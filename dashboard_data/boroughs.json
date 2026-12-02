@@ -1,0 +1,56 @@
+[
+    {
+        "borough":  "BROOKLYN",
+        "collisions":  538705,
+        "injured_coll_pct":  25.02,
+        "killed":  752,
+        "killed_per_1000":  1.396,
+        "pedestrians_killed":  402,
+        "motorists_killed":  250
+    },
+    {
+        "borough":  "QUEENS",
+        "collisions":  469016,
+        "injured_coll_pct":  22.54,
+        "killed":  687,
+        "killed_per_1000":  1.465,
+        "pedestrians_killed":  350,
+        "motorists_killed":  289
+    },
+    {
+        "borough":  "MANHATTAN",
+        "collisions":  373223,
+        "injured_coll_pct":  17.95,
+        "killed":  396,
+        "killed_per_1000":  1.061,
+        "pedestrians_killed":  267,
+        "motorists_killed":  75
+    },
+    {
+        "borough":  "UNKNOWN",
+        "collisions":  317357,
+        "injured_coll_pct":  22.1,
+        "killed":  609,
+        "killed_per_1000":  1.919,
+        "pedestrians_killed":  222,
+        "motorists_killed":  362
+    },
+    {
+        "borough":  "BRONX",
+        "collisions":  256575,
+        "injured_coll_pct":  24.27,
+        "killed":  391,
+        "killed_per_1000":  1.524,
+        "pedestrians_killed":  184,
+        "motorists_killed":  167
+    },
+    {
+        "borough":  "STATEN ISLAND",
+        "collisions":  79143,
+        "injured_coll_pct":  21.39,
+        "killed":  131,
+        "killed_per_1000":  1.655,
+        "pedestrians_killed":  52,
+        "motorists_killed":  73
+    }
+]

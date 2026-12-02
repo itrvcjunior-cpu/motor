@@ -1,0 +1,289 @@
+[
+    {
+        "factor":  "Unspecified",
+        "collisions":  703079,
+        "injured_coll_pct":  19.44,
+        "killed":  985,
+        "killed_per_1000":  1.401
+    },
+    {
+        "factor":  "Driver Inattention/Distraction",
+        "collisions":  405234,
+        "injured_coll_pct":  24.43,
+        "killed":  356,
+        "killed_per_1000":  0.879
+    },
+    {
+        "factor":  "Failure to Yield Right-of-Way",
+        "collisions":  120244,
+        "injured_coll_pct":  39.25,
+        "killed":  251,
+        "killed_per_1000":  2.087
+    },
+    {
+        "factor":  "Following Too Closely",
+        "collisions":  108440,
+        "injured_coll_pct":  25.71,
+        "killed":  22,
+        "killed_per_1000":  0.203
+    },
+    {
+        "factor":  "Backing Unsafely",
+        "collisions":  75459,
+        "injured_coll_pct":  10.19,
+        "killed":  40,
+        "killed_per_1000":  0.53
+    },
+    {
+        "factor":  "Other Vehicular",
+        "collisions":  63152,
+        "injured_coll_pct":  17.29,
+        "killed":  29,
+        "killed_per_1000":  0.459
+    },
+    {
+        "factor":  "Passing or Lane Usage Improper",
+        "collisions":  56099,
+        "injured_coll_pct":  14.84,
+        "killed":  30,
+        "killed_per_1000":  0.535
+    },
+    {
+        "factor":  "Passing Too Closely",
+        "collisions":  50354,
+        "injured_coll_pct":  6.74,
+        "killed":  2,
+        "killed_per_1000":  0.04
+    },
+    {
+        "factor":  "Turning Improperly",
+        "collisions":  50299,
+        "injured_coll_pct":  15.42,
+        "killed":  18,
+        "killed_per_1000":  0.358
+    },
+    {
+        "factor":  "Fatigued/Drowsy",
+        "collisions":  47362,
+        "injured_coll_pct":  17.6,
+        "killed":  3,
+        "killed_per_1000":  0.063
+    },
+    {
+        "factor":  "Unsafe Lane Changing",
+        "collisions":  40018,
+        "injured_coll_pct":  14.59,
+        "killed":  16,
+        "killed_per_1000":  0.4
+    },
+    {
+        "factor":  "Traffic Control Disregarded",
+        "collisions":  35715,
+        "injured_coll_pct":  45,
+        "killed":  255,
+        "killed_per_1000":  7.14
+    },
+    {
+        "factor":  "Driver Inexperience",
+        "collisions":  31649,
+        "injured_coll_pct":  21.27,
+        "killed":  60,
+        "killed_per_1000":  1.896
+    },
+    {
+        "factor":  "Unsafe Speed",
+        "collisions":  27505,
+        "injured_coll_pct":  40.93,
+        "killed":  385,
+        "killed_per_1000":  13.997
+    },
+    {
+        "factor":  "Alcohol Involvement",
+        "collisions":  21917,
+        "injured_coll_pct":  31.37,
+        "killed":  103,
+        "killed_per_1000":  4.7
+    },
+    {
+        "factor":  "Lost Consciousness",
+        "collisions":  20404,
+        "injured_coll_pct":  13.28,
+        "killed":  45,
+        "killed_per_1000":  2.205
+    },
+    {
+        "factor":  "Reaction to Uninvolved Vehicle",
+        "collisions":  19699,
+        "injured_coll_pct":  25.1,
+        "killed":  8,
+        "killed_per_1000":  0.406
+    },
+    {
+        "factor":  "Pavement Slippery",
+        "collisions":  19372,
+        "injured_coll_pct":  24.36,
+        "killed":  9,
+        "killed_per_1000":  0.465
+    },
+    {
+        "factor":  "Prescription Medication",
+        "collisions":  15409,
+        "injured_coll_pct":  13.96,
+        "killed":  7,
+        "killed_per_1000":  0.454
+    },
+    {
+        "factor":  "View Obstructed/Limited",
+        "collisions":  13356,
+        "injured_coll_pct":  31.13,
+        "killed":  19,
+        "killed_per_1000":  1.423
+    },
+    {
+        "factor":  "Outside Car Distraction",
+        "collisions":  12700,
+        "injured_coll_pct":  19.66,
+        "killed":  6,
+        "killed_per_1000":  0.472
+    },
+    {
+        "factor":  "Oversized Vehicle",
+        "collisions":  12403,
+        "injured_coll_pct":  6.09,
+        "killed":  5,
+        "killed_per_1000":  0.403
+    },
+    {
+        "factor":  "Aggressive Driving/Road Rage",
+        "collisions":  9429,
+        "injured_coll_pct":  31.51,
+        "killed":  22,
+        "killed_per_1000":  2.333
+    },
+    {
+        "factor":  "Physical Disability",
+        "collisions":  9348,
+        "injured_coll_pct":  38.54,
+        "killed":  32,
+        "killed_per_1000":  3.423
+    },
+    {
+        "factor":  "Pedestrian/Bicyclist/Other Pedestrian Error/Confusion",
+        "collisions":  9313,
+        "injured_coll_pct":  74.54,
+        "killed":  95,
+        "killed_per_1000":  10.201
+    },
+    {
+        "factor":  "Passenger Distraction",
+        "collisions":  7967,
+        "injured_coll_pct":  47.36,
+        "killed":  48,
+        "killed_per_1000":  6.025
+    },
+    {
+        "factor":  "Brakes Defective",
+        "collisions":  6804,
+        "injured_coll_pct":  32.6,
+        "killed":  0,
+        "killed_per_1000":  0
+    },
+    {
+        "factor":  "Fell Asleep",
+        "collisions":  5524,
+        "injured_coll_pct":  33.09,
+        "killed":  12,
+        "killed_per_1000":  2.172
+    },
+    {
+        "factor":  "Obstruction/Debris",
+        "collisions":  4187,
+        "injured_coll_pct":  18.29,
+        "killed":  5,
+        "killed_per_1000":  1.194
+    },
+    {
+        "factor":  "Glare",
+        "collisions":  4033,
+        "injured_coll_pct":  41.11,
+        "killed":  6,
+        "killed_per_1000":  1.488
+    },
+    {
+        "factor":  "Illness",
+        "collisions":  3776,
+        "injured_coll_pct":  38.29,
+        "killed":  53,
+        "killed_per_1000":  14.036
+    },
+    {
+        "factor":  "Failure to Keep Right",
+        "collisions":  3261,
+        "injured_coll_pct":  23.06,
+        "killed":  6,
+        "killed_per_1000":  1.84
+    },
+    {
+        "factor":  "Steering Failure",
+        "collisions":  2819,
+        "injured_coll_pct":  23.77,
+        "killed":  1,
+        "killed_per_1000":  0.355
+    },
+    {
+        "factor":  "Tire Failure/Inadequate",
+        "collisions":  2482,
+        "injured_coll_pct":  23.97,
+        "killed":  3,
+        "killed_per_1000":  1.209
+    },
+    {
+        "factor":  "Pavement Defective",
+        "collisions":  2425,
+        "injured_coll_pct":  30.19,
+        "killed":  8,
+        "killed_per_1000":  3.299
+    },
+    {
+        "factor":  "Other Electronic Device",
+        "collisions":  2331,
+        "injured_coll_pct":  19.22,
+        "killed":  3,
+        "killed_per_1000":  1.287
+    },
+    {
+        "factor":  "Animals Action",
+        "collisions":  1532,
+        "injured_coll_pct":  15.73,
+        "killed":  1,
+        "killed_per_1000":  0.653
+    },
+    {
+        "factor":  "Reaction to Other Uninvolved Vehicle",
+        "collisions":  1337,
+        "injured_coll_pct":  13.24,
+        "killed":  0,
+        "killed_per_1000":  0
+    },
+    {
+        "factor":  "Drugs (Illegal)",
+        "collisions":  1270,
+        "injured_coll_pct":  42.68,
+        "killed":  11,
+        "killed_per_1000":  8.661
+    },
+    {
+        "factor":  "Driverless/Runaway Vehicle",
+        "collisions":  1227,
+        "injured_coll_pct":  16.54,
+        "killed":  4,
+        "killed_per_1000":  3.26
+    },
+    {
+        "factor":  "Accelerator Defective",
+        "collisions":  1065,
+        "injured_coll_pct":  32.58,
+        "killed":  0,
+        "killed_per_1000":  0
+    }
+]

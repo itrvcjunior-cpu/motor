@@ -1,0 +1,184 @@
+[
+    {
+        "vehicle":  "STATION WAGON/SPORT UTILITY VEHICLE",
+        "collisions":  619250,
+        "injured_coll_pct":  22.08,
+        "killed":  779,
+        "killed_per_1000":  1.258
+    },
+    {
+        "vehicle":  "SEDAN",
+        "collisions":  600620,
+        "injured_coll_pct":  23.97,
+        "killed":  654,
+        "killed_per_1000":  1.089
+    },
+    {
+        "vehicle":  "PASSENGER VEHICLE",
+        "collisions":  416206,
+        "injured_coll_pct":  18.42,
+        "killed":  398,
+        "killed_per_1000":  0.956
+    },
+    {
+        "vehicle":  "TAXI",
+        "collisions":  82284,
+        "injured_coll_pct":  24.38,
+        "killed":  65,
+        "killed_per_1000":  0.79
+    },
+    {
+        "vehicle":  "PICK-UP TRUCK",
+        "collisions":  47625,
+        "injured_coll_pct":  17.52,
+        "killed":  79,
+        "killed_per_1000":  1.659
+    },
+    {
+        "vehicle":  "BUS",
+        "collisions":  34705,
+        "injured_coll_pct":  18.07,
+        "killed":  102,
+        "killed_per_1000":  2.939
+    },
+    {
+        "vehicle":  "VAN",
+        "collisions":  34454,
+        "injured_coll_pct":  16.27,
+        "killed":  51,
+        "killed_per_1000":  1.48
+    },
+    {
+        "vehicle":  "UNKNOWN",
+        "collisions":  33010,
+        "injured_coll_pct":  45.74,
+        "killed":  113,
+        "killed_per_1000":  3.423
+    },
+    {
+        "vehicle":  "BOX TRUCK",
+        "collisions":  23731,
+        "injured_coll_pct":  12.28,
+        "killed":  59,
+        "killed_per_1000":  2.486
+    },
+    {
+        "vehicle":  "OTHER",
+        "collisions":  22972,
+        "injured_coll_pct":  14.22,
+        "killed":  23,
+        "killed_per_1000":  1.001
+    },
+    {
+        "vehicle":  "BICYCLE",
+        "collisions":  14843,
+        "injured_coll_pct":  83.83,
+        "killed":  43,
+        "killed_per_1000":  2.897
+    },
+    {
+        "vehicle":  "LARGE COM VEH(6 OR MORE TIRES)",
+        "collisions":  14397,
+        "injured_coll_pct":  8.9,
+        "killed":  48,
+        "killed_per_1000":  3.334
+    },
+    {
+        "vehicle":  "SMALL COM VEH(4 TIRES)",
+        "collisions":  13216,
+        "injured_coll_pct":  10.03,
+        "killed":  10,
+        "killed_per_1000":  0.757
+    },
+    {
+        "vehicle":  "MOTORCYCLE",
+        "collisions":  12013,
+        "injured_coll_pct":  56.64,
+        "killed":  283,
+        "killed_per_1000":  23.558
+    },
+    {
+        "vehicle":  "LIVERY VEHICLE",
+        "collisions":  10481,
+        "injured_coll_pct":  23.02,
+        "killed":  7,
+        "killed_per_1000":  0.668
+    },
+    {
+        "vehicle":  "TRACTOR TRUCK DIESEL",
+        "collisions":  10083,
+        "injured_coll_pct":  12.11,
+        "killed":  37,
+        "killed_per_1000":  3.67
+    },
+    {
+        "vehicle":  "AMBULANCE",
+        "collisions":  7449,
+        "injured_coll_pct":  11.25,
+        "killed":  7,
+        "killed_per_1000":  0.94
+    },
+    {
+        "vehicle":  "DUMP",
+        "collisions":  3769,
+        "injured_coll_pct":  16.5,
+        "killed":  32,
+        "killed_per_1000":  8.49
+    },
+    {
+        "vehicle":  "CONVERTIBLE",
+        "collisions":  3659,
+        "injured_coll_pct":  20.2,
+        "killed":  8,
+        "killed_per_1000":  2.186
+    },
+    {
+        "vehicle":  "E-BIKE",
+        "collisions":  2951,
+        "injured_coll_pct":  87.7,
+        "killed":  28,
+        "killed_per_1000":  9.488
+    },
+    {
+        "vehicle":  "FLAT BED",
+        "collisions":  2341,
+        "injured_coll_pct":  15.04,
+        "killed":  21,
+        "killed_per_1000":  8.971
+    },
+    {
+        "vehicle":  "GARBAGE OR REFUSE",
+        "collisions":  2169,
+        "injured_coll_pct":  17.43,
+        "killed":  13,
+        "killed_per_1000":  5.994
+    },
+    {
+        "vehicle":  "E-SCOOTER",
+        "collisions":  2060,
+        "injured_coll_pct":  87.14,
+        "killed":  9,
+        "killed_per_1000":  4.369
+    },
+    {
+        "vehicle":  "CARRY ALL",
+        "collisions":  1860,
+        "injured_coll_pct":  11.88,
+        "killed":  1,
+        "killed_per_1000":  0.538
+    },
+    {
+        "vehicle":  "MOPED",
+        "collisions":  1630,
+        "injured_coll_pct":  78.47,
+        "killed":  11,
+        "killed_per_1000":  6.748
+    },
+    {
+        "vehicle":  "TRACTOR TRUCK GASOLINE",
+        "collisions":  1533,
+        "injured_coll_pct":  9.85,
+        "killed":  3,
+        "killed_per_1000":  1.957
+    }
+]

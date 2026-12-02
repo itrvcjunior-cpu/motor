@@ -1,0 +1,170 @@
+[
+    {
+        "hour":  0,
+        "collisions":  65034,
+        "injured_coll_pct":  24.79,
+        "killed":  154,
+        "killed_per_1000":  2.368
+    },
+    {
+        "hour":  1,
+        "collisions":  34988,
+        "injured_coll_pct":  24.6,
+        "killed":  120,
+        "killed_per_1000":  3.43
+    },
+    {
+        "hour":  2,
+        "collisions":  26810,
+        "injured_coll_pct":  25.31,
+        "killed":  114,
+        "killed_per_1000":  4.252
+    },
+    {
+        "hour":  3,
+        "collisions":  23532,
+        "injured_coll_pct":  26.38,
+        "killed":  128,
+        "killed_per_1000":  5.439
+    },
+    {
+        "hour":  4,
+        "collisions":  26654,
+        "injured_coll_pct":  26.8,
+        "killed":  166,
+        "killed_per_1000":  6.228
+    },
+    {
+        "hour":  5,
+        "collisions":  28975,
+        "injured_coll_pct":  25.71,
+        "killed":  118,
+        "killed_per_1000":  4.072
+    },
+    {
+        "hour":  6,
+        "collisions":  45065,
+        "injured_coll_pct":  24.26,
+        "killed":  119,
+        "killed_per_1000":  2.641
+    },
+    {
+        "hour":  7,
+        "collisions":  61578,
+        "injured_coll_pct":  23.41,
+        "killed":  78,
+        "killed_per_1000":  1.267
+    },
+    {
+        "hour":  8,
+        "collisions":  111706,
+        "injured_coll_pct":  20.23,
+        "killed":  82,
+        "killed_per_1000":  0.734
+    },
+    {
+        "hour":  9,
+        "collisions":  108042,
+        "injured_coll_pct":  18.26,
+        "killed":  85,
+        "killed_per_1000":  0.787
+    },
+    {
+        "hour":  10,
+        "collisions":  100914,
+        "injured_coll_pct":  17.82,
+        "killed":  107,
+        "killed_per_1000":  1.06
+    },
+    {
+        "hour":  11,
+        "collisions":  105276,
+        "injured_coll_pct":  18.85,
+        "killed":  91,
+        "killed_per_1000":  0.864
+    },
+    {
+        "hour":  12,
+        "collisions":  111946,
+        "injured_coll_pct":  19.5,
+        "killed":  102,
+        "killed_per_1000":  0.911
+    },
+    {
+        "hour":  13,
+        "collisions":  117643,
+        "injured_coll_pct":  19.93,
+        "killed":  105,
+        "killed_per_1000":  0.893
+    },
+    {
+        "hour":  14,
+        "collisions":  135902,
+        "injured_coll_pct":  20.44,
+        "killed":  103,
+        "killed_per_1000":  0.758
+    },
+    {
+        "hour":  15,
+        "collisions":  127368,
+        "injured_coll_pct":  22.79,
+        "killed":  108,
+        "killed_per_1000":  0.848
+    },
+    {
+        "hour":  16,
+        "collisions":  146894,
+        "injured_coll_pct":  21.29,
+        "killed":  116,
+        "killed_per_1000":  0.79
+    },
+    {
+        "hour":  17,
+        "collisions":  143637,
+        "injured_coll_pct":  22.77,
+        "killed":  157,
+        "killed_per_1000":  1.093
+    },
+    {
+        "hour":  18,
+        "collisions":  126250,
+        "injured_coll_pct":  24.17,
+        "killed":  160,
+        "killed_per_1000":  1.267
+    },
+    {
+        "hour":  19,
+        "collisions":  103398,
+        "injured_coll_pct":  25.3,
+        "killed":  147,
+        "killed_per_1000":  1.422
+    },
+    {
+        "hour":  20,
+        "collisions":  86382,
+        "injured_coll_pct":  26.69,
+        "killed":  141,
+        "killed_per_1000":  1.632
+    },
+    {
+        "hour":  21,
+        "collisions":  73228,
+        "injured_coll_pct":  27.29,
+        "killed":  156,
+        "killed_per_1000":  2.13
+    },
+    {
+        "hour":  22,
+        "collisions":  66757,
+        "injured_coll_pct":  26.87,
+        "killed":  146,
+        "killed_per_1000":  2.187
+    },
+    {
+        "hour":  23,
+        "collisions":  56040,
+        "injured_coll_pct":  27.33,
+        "killed":  163,
+        "killed_per_1000":  2.909
+    }
+]

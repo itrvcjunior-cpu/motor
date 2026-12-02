@@ -1,0 +1,818 @@
+[
+    {
+        "ym":  "2012-07",
+        "collisions":  16992,
+        "injured":  4855,
+        "killed":  22
+    },
+    {
+        "ym":  "2012-08",
+        "collisions":  17142,
+        "injured":  4751,
+        "killed":  27
+    },
+    {
+        "ym":  "2012-09",
+        "collisions":  16535,
+        "injured":  4689,
+        "killed":  26
+    },
+    {
+        "ym":  "2012-10",
+        "collisions":  16864,
+        "injured":  4572,
+        "killed":  21
+    },
+    {
+        "ym":  "2012-11",
+        "collisions":  15889,
+        "injured":  3995,
+        "killed":  14
+    },
+    {
+        "ym":  "2012-12",
+        "collisions":  17123,
+        "injured":  4591,
+        "killed":  27
+    },
+    {
+        "ym":  "2013-01",
+        "collisions":  15643,
+        "injured":  4043,
+        "killed":  29
+    },
+    {
+        "ym":  "2013-02",
+        "collisions":  14399,
+        "injured":  3562,
+        "killed":  20
+    },
+    {
+        "ym":  "2013-03",
+        "collisions":  16509,
+        "injured":  4187,
+        "killed":  23
+    },
+    {
+        "ym":  "2013-04",
+        "collisions":  16439,
+        "injured":  4437,
+        "killed":  16
+    },
+    {
+        "ym":  "2013-05",
+        "collisions":  18488,
+        "injured":  5025,
+        "killed":  16
+    },
+    {
+        "ym":  "2013-06",
+        "collisions":  18205,
+        "injured":  5110,
+        "killed":  23
+    },
+    {
+        "ym":  "2013-07",
+        "collisions":  17578,
+        "injured":  5087,
+        "killed":  24
+    },
+    {
+        "ym":  "2013-08",
+        "collisions":  16759,
+        "injured":  4851,
+        "killed":  35
+    },
+    {
+        "ym":  "2013-09",
+        "collisions":  16956,
+        "injured":  4994,
+        "killed":  26
+    },
+    {
+        "ym":  "2013-10",
+        "collisions":  17713,
+        "injured":  4842,
+        "killed":  23
+    },
+    {
+        "ym":  "2013-11",
+        "collisions":  17771,
+        "injured":  4705,
+        "killed":  36
+    },
+    {
+        "ym":  "2013-12",
+        "collisions":  17280,
+        "injured":  4285,
+        "killed":  26
+    },
+    {
+        "ym":  "2014-01",
+        "collisions":  16674,
+        "injured":  3921,
+        "killed":  23
+    },
+    {
+        "ym":  "2014-02",
+        "collisions":  15738,
+        "injured":  3106,
+        "killed":  13
+    },
+    {
+        "ym":  "2014-03",
+        "collisions":  15861,
+        "injured":  3855,
+        "killed":  18
+    },
+    {
+        "ym":  "2014-04",
+        "collisions":  16371,
+        "injured":  4048,
+        "killed":  22
+    },
+    {
+        "ym":  "2014-05",
+        "collisions":  18276,
+        "injured":  4660,
+        "killed":  26
+    },
+    {
+        "ym":  "2014-06",
+        "collisions":  18410,
+        "injured":  4986,
+        "killed":  22
+    },
+    {
+        "ym":  "2014-07",
+        "collisions":  17458,
+        "injured":  4605,
+        "killed":  29
+    },
+    {
+        "ym":  "2014-08",
+        "collisions":  17093,
+        "injured":  4478,
+        "killed":  22
+    },
+    {
+        "ym":  "2014-09",
+        "collisions":  17828,
+        "injured":  4465,
+        "killed":  28
+    },
+    {
+        "ym":  "2014-10",
+        "collisions":  18086,
+        "injured":  4727,
+        "killed":  20
+    },
+    {
+        "ym":  "2014-11",
+        "collisions":  16983,
+        "injured":  4243,
+        "killed":  26
+    },
+    {
+        "ym":  "2014-12",
+        "collisions":  17255,
+        "injured":  4129,
+        "killed":  13
+    },
+    {
+        "ym":  "2015-01",
+        "collisions":  16127,
+        "injured":  3485,
+        "killed":  16
+    },
+    {
+        "ym":  "2015-02",
+        "collisions":  15713,
+        "injured":  3005,
+        "killed":  16
+    },
+    {
+        "ym":  "2015-03",
+        "collisions":  17955,
+        "injured":  3679,
+        "killed":  13
+    },
+    {
+        "ym":  "2015-04",
+        "collisions":  16793,
+        "injured":  3924,
+        "killed":  21
+    },
+    {
+        "ym":  "2015-05",
+        "collisions":  19273,
+        "injured":  4826,
+        "killed":  29
+    },
+    {
+        "ym":  "2015-06",
+        "collisions":  18825,
+        "injured":  4658,
+        "killed":  20
+    },
+    {
+        "ym":  "2015-07",
+        "collisions":  18770,
+        "injured":  4729,
+        "killed":  20
+    },
+    {
+        "ym":  "2015-08",
+        "collisions":  18980,
+        "injured":  4800,
+        "killed":  22
+    },
+    {
+        "ym":  "2015-09",
+        "collisions":  18514,
+        "injured":  4518,
+        "killed":  14
+    },
+    {
+        "ym":  "2015-10",
+        "collisions":  19849,
+        "injured":  4817,
+        "killed":  24
+    },
+    {
+        "ym":  "2015-11",
+        "collisions":  18022,
+        "injured":  4361,
+        "killed":  26
+    },
+    {
+        "ym":  "2015-12",
+        "collisions":  18873,
+        "injured":  4556,
+        "killed":  22
+    },
+    {
+        "ym":  "2016-01",
+        "collisions":  18097,
+        "injured":  3689,
+        "killed":  17
+    },
+    {
+        "ym":  "2016-02",
+        "collisions":  15987,
+        "injured":  3467,
+        "killed":  19
+    },
+    {
+        "ym":  "2016-03",
+        "collisions":  18781,
+        "injured":  4823,
+        "killed":  11
+    },
+    {
+        "ym":  "2016-04",
+        "collisions":  18577,
+        "injured":  5167,
+        "killed":  17
+    },
+    {
+        "ym":  "2016-05",
+        "collisions":  20185,
+        "injured":  5572,
+        "killed":  22
+    },
+    {
+        "ym":  "2016-06",
+        "collisions":  20711,
+        "injured":  5673,
+        "killed":  29
+    },
+    {
+        "ym":  "2016-07",
+        "collisions":  19970,
+        "injured":  5723,
+        "killed":  21
+    },
+    {
+        "ym":  "2016-08",
+        "collisions":  19700,
+        "injured":  5512,
+        "killed":  29
+    },
+    {
+        "ym":  "2016-09",
+        "collisions":  19512,
+        "injured":  5497,
+        "killed":  18
+    },
+    {
+        "ym":  "2016-10",
+        "collisions":  19677,
+        "injured":  5197,
+        "killed":  21
+    },
+    {
+        "ym":  "2016-11",
+        "collisions":  19388,
+        "injured":  5108,
+        "killed":  18
+    },
+    {
+        "ym":  "2016-12",
+        "collisions":  19246,
+        "injured":  4889,
+        "killed":  24
+    },
+    {
+        "ym":  "2017-01",
+        "collisions":  17549,
+        "injured":  4514,
+        "killed":  18
+    },
+    {
+        "ym":  "2017-02",
+        "collisions":  15836,
+        "injured":  3951,
+        "killed":  13
+    },
+    {
+        "ym":  "2017-03",
+        "collisions":  19336,
+        "injured":  4448,
+        "killed":  17
+    },
+    {
+        "ym":  "2017-04",
+        "collisions":  17829,
+        "injured":  4546,
+        "killed":  23
+    },
+    {
+        "ym":  "2017-05",
+        "collisions":  21012,
+        "injured":  5466,
+        "killed":  13
+    },
+    {
+        "ym":  "2017-06",
+        "collisions":  21373,
+        "injured":  5729,
+        "killed":  21
+    },
+    {
+        "ym":  "2017-07",
+        "collisions":  19593,
+        "injured":  5452,
+        "killed":  32
+    },
+    {
+        "ym":  "2017-08",
+        "collisions":  19137,
+        "injured":  5348,
+        "killed":  23
+    },
+    {
+        "ym":  "2017-09",
+        "collisions":  19604,
+        "injured":  5610,
+        "killed":  28
+    },
+    {
+        "ym":  "2017-10",
+        "collisions":  20360,
+        "injured":  5622,
+        "killed":  28
+    },
+    {
+        "ym":  "2017-11",
+        "collisions":  19661,
+        "injured":  5022,
+        "killed":  24
+    },
+    {
+        "ym":  "2017-12",
+        "collisions":  19717,
+        "injured":  4951,
+        "killed":  16
+    },
+    {
+        "ym":  "2018-01",
+        "collisions":  18122,
+        "injured":  4463,
+        "killed":  12
+    },
+    {
+        "ym":  "2018-02",
+        "collisions":  15990,
+        "injured":  4049,
+        "killed":  16
+    },
+    {
+        "ym":  "2018-03",
+        "collisions":  19274,
+        "injured":  4751,
+        "killed":  19
+    },
+    {
+        "ym":  "2018-04",
+        "collisions":  18195,
+        "injured":  4676,
+        "killed":  17
+    },
+    {
+        "ym":  "2018-05",
+        "collisions":  20843,
+        "injured":  5667,
+        "killed":  14
+    },
+    {
+        "ym":  "2018-06",
+        "collisions":  20796,
+        "injured":  5618,
+        "killed":  21
+    },
+    {
+        "ym":  "2018-07",
+        "collisions":  19707,
+        "injured":  5493,
+        "killed":  17
+    },
+    {
+        "ym":  "2018-08",
+        "collisions":  19642,
+        "injured":  5557,
+        "killed":  18
+    },
+    {
+        "ym":  "2018-09",
+        "collisions":  19238,
+        "injured":  5568,
+        "killed":  32
+    },
+    {
+        "ym":  "2018-10",
+        "collisions":  20820,
+        "injured":  5656,
+        "killed":  19
+    },
+    {
+        "ym":  "2018-11",
+        "collisions":  19436,
+        "injured":  5030,
+        "killed":  23
+    },
+    {
+        "ym":  "2018-12",
+        "collisions":  19501,
+        "injured":  5416,
+        "killed":  23
+    },
+    {
+        "ym":  "2019-01",
+        "collisions":  16929,
+        "injured":  4427,
+        "killed":  22
+    },
+    {
+        "ym":  "2019-02",
+        "collisions":  16065,
+        "injured":  4173,
+        "killed":  14
+    },
+    {
+        "ym":  "2019-03",
+        "collisions":  17759,
+        "injured":  4637,
+        "killed":  16
+    },
+    {
+        "ym":  "2019-04",
+        "collisions":  16829,
+        "injured":  4811,
+        "killed":  20
+    },
+    {
+        "ym":  "2019-05",
+        "collisions":  19588,
+        "injured":  5729,
+        "killed":  22
+    },
+    {
+        "ym":  "2019-06",
+        "collisions":  19516,
+        "injured":  5925,
+        "killed":  23
+    },
+    {
+        "ym":  "2019-07",
+        "collisions":  18421,
+        "injured":  5657,
+        "killed":  21
+    },
+    {
+        "ym":  "2019-08",
+        "collisions":  17215,
+        "injured":  5494,
+        "killed":  22
+    },
+    {
+        "ym":  "2019-09",
+        "collisions":  17541,
+        "injured":  5312,
+        "killed":  21
+    },
+    {
+        "ym":  "2019-10",
+        "collisions":  17611,
+        "injured":  5270,
+        "killed":  20
+    },
+    {
+        "ym":  "2019-11",
+        "collisions":  16953,
+        "injured":  4770,
+        "killed":  18
+    },
+    {
+        "ym":  "2019-12",
+        "collisions":  17059,
+        "injured":  5184,
+        "killed":  25
+    },
+    {
+        "ym":  "2020-01",
+        "collisions":  14366,
+        "injured":  4228,
+        "killed":  20
+    },
+    {
+        "ym":  "2020-02",
+        "collisions":  13704,
+        "injured":  4045,
+        "killed":  21
+    },
+    {
+        "ym":  "2020-03",
+        "collisions":  11077,
+        "injured":  3164,
+        "killed":  8
+    },
+    {
+        "ym":  "2020-04",
+        "collisions":  4130,
+        "injured":  1312,
+        "killed":  14
+    },
+    {
+        "ym":  "2020-05",
+        "collisions":  6164,
+        "injured":  2551,
+        "killed":  12
+    },
+    {
+        "ym":  "2020-06",
+        "collisions":  7647,
+        "injured":  3635,
+        "killed":  32
+    },
+    {
+        "ym":  "2020-07",
+        "collisions":  9277,
+        "injured":  4353,
+        "killed":  23
+    },
+    {
+        "ym":  "2020-08",
+        "collisions":  9823,
+        "injured":  4733,
+        "killed":  22
+    },
+    {
+        "ym":  "2020-09",
+        "collisions":  9610,
+        "injured":  4695,
+        "killed":  37
+    },
+    {
+        "ym":  "2020-10",
+        "collisions":  9710,
+        "injured":  4355,
+        "killed":  28
+    },
+    {
+        "ym":  "2020-11",
+        "collisions":  9029,
+        "injured":  4118,
+        "killed":  31
+    },
+    {
+        "ym":  "2020-12",
+        "collisions":  8379,
+        "injured":  3425,
+        "killed":  21
+    },
+    {
+        "ym":  "2021-01",
+        "collisions":  7719,
+        "injured":  3125,
+        "killed":  17
+    },
+    {
+        "ym":  "2021-02",
+        "collisions":  6976,
+        "injured":  2555,
+        "killed":  12
+    },
+    {
+        "ym":  "2021-03",
+        "collisions":  8262,
+        "injured":  3525,
+        "killed":  19
+    },
+    {
+        "ym":  "2021-04",
+        "collisions":  8752,
+        "injured":  4097,
+        "killed":  27
+    },
+    {
+        "ym":  "2021-05",
+        "collisions":  10289,
+        "injured":  5040,
+        "killed":  33
+    },
+    {
+        "ym":  "2021-06",
+        "collisions":  10609,
+        "injured":  5086,
+        "killed":  27
+    },
+    {
+        "ym":  "2021-07",
+        "collisions":  10002,
+        "injured":  4829,
+        "killed":  29
+    },
+    {
+        "ym":  "2021-08",
+        "collisions":  9880,
+        "injured":  4912,
+        "killed":  27
+    },
+    {
+        "ym":  "2021-09",
+        "collisions":  9896,
+        "injured":  4977,
+        "killed":  25
+    },
+    {
+        "ym":  "2021-10",
+        "collisions":  10204,
+        "injured":  5030,
+        "killed":  33
+    },
+    {
+        "ym":  "2021-11",
+        "collisions":  9376,
+        "injured":  4506,
+        "killed":  24
+    },
+    {
+        "ym":  "2021-12",
+        "collisions":  8583,
+        "injured":  4099,
+        "killed":  23
+    },
+    {
+        "ym":  "2022-01",
+        "collisions":  7915,
+        "injured":  3201,
+        "killed":  21
+    },
+    {
+        "ym":  "2022-02",
+        "collisions":  7391,
+        "injured":  3333,
+        "killed":  26
+    },
+    {
+        "ym":  "2022-03",
+        "collisions":  8858,
+        "injured":  4204,
+        "killed":  16
+    },
+    {
+        "ym":  "2022-04",
+        "collisions":  8549,
+        "injured":  4153,
+        "killed":  10
+    },
+    {
+        "ym":  "2022-05",
+        "collisions":  9463,
+        "injured":  4708,
+        "killed":  27
+    },
+    {
+        "ym":  "2022-06",
+        "collisions":  9478,
+        "injured":  4987,
+        "killed":  24
+    },
+    {
+        "ym":  "2022-07",
+        "collisions":  8884,
+        "injured":  4880,
+        "killed":  40
+    },
+    {
+        "ym":  "2022-08",
+        "collisions":  8923,
+        "injured":  4881,
+        "killed":  26
+    },
+    {
+        "ym":  "2022-09",
+        "collisions":  8884,
+        "injured":  4565,
+        "killed":  16
+    },
+    {
+        "ym":  "2022-10",
+        "collisions":  8958,
+        "injured":  4535,
+        "killed":  26
+    },
+    {
+        "ym":  "2022-11",
+        "collisions":  8183,
+        "injured":  4206,
+        "killed":  28
+    },
+    {
+        "ym":  "2022-12",
+        "collisions":  8390,
+        "injured":  4275,
+        "killed":  27
+    },
+    {
+        "ym":  "2023-01",
+        "collisions":  7413,
+        "injured":  3696,
+        "killed":  20
+    },
+    {
+        "ym":  "2023-02",
+        "collisions":  6877,
+        "injured":  3533,
+        "killed":  14
+    },
+    {
+        "ym":  "2023-03",
+        "collisions":  8166,
+        "injured":  4295,
+        "killed":  21
+    },
+    {
+        "ym":  "2023-04",
+        "collisions":  7764,
+        "injured":  4305,
+        "killed":  20
+    },
+    {
+        "ym":  "2023-05",
+        "collisions":  8982,
+        "injured":  5001,
+        "killed":  25
+    },
+    {
+        "ym":  "2023-06",
+        "collisions":  8174,
+        "injured":  4588,
+        "killed":  22
+    },
+    {
+        "ym":  "2023-07",
+        "collisions":  8229,
+        "injured":  5132,
+        "killed":  20
+    },
+    {
+        "ym":  "2023-08",
+        "collisions":  7979,
+        "injured":  4785,
+        "killed":  28
+    },
+    {
+        "ym":  "2023-09",
+        "collisions":  8155,
+        "injured":  4705,
+        "killed":  18
+    },
+    {
+        "ym":  "2023-10",
+        "collisions":  3040,
+        "injured":  1818,
+        "killed":  10
+    }
+]

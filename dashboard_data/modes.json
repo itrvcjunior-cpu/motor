@@ -1,0 +1,362 @@
+[
+    {
+        "year":  "2012",
+        "mode":  "E-BIKE",
+        "collisions":  0
+    },
+    {
+        "year":  "2012",
+        "mode":  "E-SCOOTER",
+        "collisions":  1
+    },
+    {
+        "year":  "2012",
+        "mode":  "BICYCLE",
+        "collisions":  2789
+    },
+    {
+        "year":  "2012",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1238
+    },
+    {
+        "year":  "2012",
+        "mode":  "TAXI",
+        "collisions":  7034
+    },
+    {
+        "year":  "2012",
+        "mode":  "BUS",
+        "collisions":  3004
+    },
+    {
+        "year":  "2013",
+        "mode":  "E-BIKE",
+        "collisions":  0
+    },
+    {
+        "year":  "2013",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2013",
+        "mode":  "BICYCLE",
+        "collisions":  5185
+    },
+    {
+        "year":  "2013",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2194
+    },
+    {
+        "year":  "2013",
+        "mode":  "TAXI",
+        "collisions":  14943
+    },
+    {
+        "year":  "2013",
+        "mode":  "BUS",
+        "collisions":  6584
+    },
+    {
+        "year":  "2014",
+        "mode":  "E-BIKE",
+        "collisions":  0
+    },
+    {
+        "year":  "2014",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2014",
+        "mode":  "BICYCLE",
+        "collisions":  5155
+    },
+    {
+        "year":  "2014",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2029
+    },
+    {
+        "year":  "2014",
+        "mode":  "TAXI",
+        "collisions":  14926
+    },
+    {
+        "year":  "2014",
+        "mode":  "BUS",
+        "collisions":  7108
+    },
+    {
+        "year":  "2015",
+        "mode":  "E-BIKE",
+        "collisions":  0
+    },
+    {
+        "year":  "2015",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2015",
+        "mode":  "BICYCLE",
+        "collisions":  5512
+    },
+    {
+        "year":  "2015",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2186
+    },
+    {
+        "year":  "2015",
+        "mode":  "TAXI",
+        "collisions":  14837
+    },
+    {
+        "year":  "2015",
+        "mode":  "BUS",
+        "collisions":  7245
+    },
+    {
+        "year":  "2016",
+        "mode":  "E-BIKE",
+        "collisions":  4
+    },
+    {
+        "year":  "2016",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2016",
+        "mode":  "BICYCLE",
+        "collisions":  6564
+    },
+    {
+        "year":  "2016",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2160
+    },
+    {
+        "year":  "2016",
+        "mode":  "TAXI",
+        "collisions":  15266
+    },
+    {
+        "year":  "2016",
+        "mode":  "BUS",
+        "collisions":  7372
+    },
+    {
+        "year":  "2017",
+        "mode":  "E-BIKE",
+        "collisions":  6
+    },
+    {
+        "year":  "2017",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2017",
+        "mode":  "BICYCLE",
+        "collisions":  6397
+    },
+    {
+        "year":  "2017",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2095
+    },
+    {
+        "year":  "2017",
+        "mode":  "TAXI",
+        "collisions":  17006
+    },
+    {
+        "year":  "2017",
+        "mode":  "BUS",
+        "collisions":  7239
+    },
+    {
+        "year":  "2018",
+        "mode":  "E-BIKE",
+        "collisions":  16
+    },
+    {
+        "year":  "2018",
+        "mode":  "E-SCOOTER",
+        "collisions":  0
+    },
+    {
+        "year":  "2018",
+        "mode":  "BICYCLE",
+        "collisions":  6147
+    },
+    {
+        "year":  "2018",
+        "mode":  "MOTORCYCLE",
+        "collisions":  2076
+    },
+    {
+        "year":  "2018",
+        "mode":  "TAXI",
+        "collisions":  19205
+    },
+    {
+        "year":  "2018",
+        "mode":  "BUS",
+        "collisions":  6974
+    },
+    {
+        "year":  "2019",
+        "mode":  "E-BIKE",
+        "collisions":  312
+    },
+    {
+        "year":  "2019",
+        "mode":  "E-SCOOTER",
+        "collisions":  344
+    },
+    {
+        "year":  "2019",
+        "mode":  "BICYCLE",
+        "collisions":  5962
+    },
+    {
+        "year":  "2019",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1953
+    },
+    {
+        "year":  "2019",
+        "mode":  "TAXI",
+        "collisions":  15879
+    },
+    {
+        "year":  "2019",
+        "mode":  "BUS",
+        "collisions":  6579
+    },
+    {
+        "year":  "2020",
+        "mode":  "E-BIKE",
+        "collisions":  913
+    },
+    {
+        "year":  "2020",
+        "mode":  "E-SCOOTER",
+        "collisions":  1105
+    },
+    {
+        "year":  "2020",
+        "mode":  "BICYCLE",
+        "collisions":  5225
+    },
+    {
+        "year":  "2020",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1515
+    },
+    {
+        "year":  "2020",
+        "mode":  "TAXI",
+        "collisions":  5749
+    },
+    {
+        "year":  "2020",
+        "mode":  "BUS",
+        "collisions":  2734
+    },
+    {
+        "year":  "2021",
+        "mode":  "E-BIKE",
+        "collisions":  2686
+    },
+    {
+        "year":  "2021",
+        "mode":  "E-SCOOTER",
+        "collisions":  1357
+    },
+    {
+        "year":  "2021",
+        "mode":  "BICYCLE",
+        "collisions":  5081
+    },
+    {
+        "year":  "2021",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1728
+    },
+    {
+        "year":  "2021",
+        "mode":  "TAXI",
+        "collisions":  3946
+    },
+    {
+        "year":  "2021",
+        "mode":  "BUS",
+        "collisions":  3246
+    },
+    {
+        "year":  "2022",
+        "mode":  "E-BIKE",
+        "collisions":  2554
+    },
+    {
+        "year":  "2022",
+        "mode":  "E-SCOOTER",
+        "collisions":  1528
+    },
+    {
+        "year":  "2022",
+        "mode":  "BICYCLE",
+        "collisions":  5347
+    },
+    {
+        "year":  "2022",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1670
+    },
+    {
+        "year":  "2022",
+        "mode":  "TAXI",
+        "collisions":  3801
+    },
+    {
+        "year":  "2022",
+        "mode":  "BUS",
+        "collisions":  3615
+    },
+    {
+        "year":  "2023",
+        "mode":  "E-BIKE",
+        "collisions":  2055
+    },
+    {
+        "year":  "2023",
+        "mode":  "E-SCOOTER",
+        "collisions":  1255
+    },
+    {
+        "year":  "2023",
+        "mode":  "BICYCLE",
+        "collisions":  4283
+    },
+    {
+        "year":  "2023",
+        "mode":  "MOTORCYCLE",
+        "collisions":  1599
+    },
+    {
+        "year":  "2023",
+        "mode":  "TAXI",
+        "collisions":  2779
+    },
+    {
+        "year":  "2023",
+        "mode":  "BUS",
+        "collisions":  2550
+    }
+]
