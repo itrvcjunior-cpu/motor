@@ -1,0 +1,171 @@
+﻿แถวข้อมูลที่อ่านได้ (ไม่รวมหัวตาราง): 2034019
+เซลล์กริดเขต=49517 เซลล์กริด ZIP=49513 คู่ถนน=78646
+แถวที่เขียน: 2034019 (เท่ากับต้นฉบับ)
+วันที่อ่านไม่ได้: 0
+--- พิกัด: original=1798714 missing=230884 ลบ(0,0)=4272 ลบนอกกรอบ=149 ลบอ่านไม่ได้=0
+--- เขต: original=1401232 inferred_coords=306813 inferred_street=8617 missing=317357
+--- ZIP: original=1400949 inferred_coords=247692 ว่างหลังกู้=385378 (รูปแบบผิดที่ถูกลบ/ทดแทน=0)
+--- ความแม่นยำการกู้คืน (ทดสอบกับแถวที่รู้ค่าจริง โดยไม่นับแถวตัวเอง)
+เขตจากพิกัด: ทำนายได้ 1300019/1361538 (95.48%) ถูก 1299655 (99.97%)
+เขตจากชื่อถนน: ทำนายได้ 1046080/1097948 (95.28%) ถูก 1045982 (99.99%)
+ZIP จากพิกัด: ทำนายได้ 1101285/1361279 (80.90%) ถูก 1099975 (99.88%)
+--- จำนวนผู้บาดเจ็บ/เสียชีวิต: เติม injured=18 เติม killed=31 ไม่ตรง injured=6890 (รวม<ผลรวมย่อย 227, รวม>ผลรวมย่อย 6663) ไม่ตรง killed=55
+casualty_flag OK: 2027052
+casualty_flag MISMATCH: 6940
+casualty_flag FILLED: 27
+--- ปัจจัย: เติม Unspecified ใน factor 1=6442 ค่าเป็นตัวเลขล้วน->Unspecified=142 แก้การสะกด/ตัวพิมพ์=3133
+--- ประเภทรถ: เติม UNKNOWN ใน vehicle 1=12905
+--- ค่าว่างหลังทำความสะอาด
+crash_date: 0 (0.00%)
+crash_time: 0 (0.00%)
+borough: 317357 (15.60%)
+zip_code: 385378 (18.95%)
+latitude: 235305 (11.57%)
+longitude: 235305 (11.57%)
+on_street_name: 429181 (21.10%)
+cross_street_name: 763527 (37.54%)
+off_street_name: 1697255 (83.44%)
+persons_injured: 0 (0.00%)
+persons_killed: 0 (0.00%)
+pedestrians_injured: 0 (0.00%)
+pedestrians_killed: 0 (0.00%)
+cyclists_injured: 0 (0.00%)
+cyclists_killed: 0 (0.00%)
+motorists_injured: 0 (0.00%)
+motorists_killed: 0 (0.00%)
+contributing_factor_vehicle_1: 0 (0.00%)
+contributing_factor_vehicle_2: 311455 (15.31%)
+contributing_factor_vehicle_3: 1889497 (92.89%)
+contributing_factor_vehicle_4: 2001552 (98.40%)
+contributing_factor_vehicle_5: 2025235 (99.57%)
+collision_id: 0 (0.00%)
+vehicle_type_code_1: 0 (0.00%)
+vehicle_type_code_2: 382058 (18.78%)
+vehicle_type_code_3: 1894591 (93.15%)
+vehicle_type_code_4: 2002641 (98.46%)
+vehicle_type_code_5: 2025502 (99.58%)
+num_vehicles: 0 (0.00%)
+borough_source: 0 (0.00%)
+zip_source: 0 (0.00%)
+coord_status: 0 (0.00%)
+casualty_flag: 0 (0.00%)
+--- ค่าที่ต่างกัน: factor=56 vehicle_type=1777
+--- contributing factor ทั้งหมด
+Unspecified: 2327024
+Driver Inattention/Distraction: 499934
+Failure to Yield Right-of-Way: 137250
+Following Too Closely: 129345
+Other Vehicular: 98189
+Backing Unsafely: 83384
+Passing or Lane Usage Improper: 68779
+Fatigued/Drowsy: 59261
+Turning Improperly: 59026
+Passing Too Closely: 58941
+Unsafe Lane Changing: 46700
+Traffic Control Disregarded: 43107
+Driver Inexperience: 38421
+Unsafe Speed: 32781
+Lost Consciousness: 25674
+Pavement Slippery: 23948
+Alcohol Involvement: 23596
+Reaction to Uninvolved Vehicle: 23229
+Prescription Medication: 18454
+View Obstructed/Limited: 16474
+Outside Car Distraction: 15458
+Oversized Vehicle: 14683
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion: 11602
+Physical Disability: 11569
+Aggressive Driving/Road Rage: 11104
+Passenger Distraction: 9467
+Brakes Defective: 7251
+Fell Asleep: 6101
+Obstruction/Debris: 4983
+Glare: 4528
+Illness: 4269
+Failure to Keep Right: 3981
+Other Electronic Device: 3009
+Steering Failure: 2921
+Pavement Defective: 2632
+Tire Failure/Inadequate: 2601
+Reaction to Other Uninvolved Vehicle: 1716
+Animals Action: 1606
+Lane Marking Improper/Inadequate: 1520
+Drugs (Illegal): 1439
+Traffic Control Device Improper/Non-Working: 1353
+Driverless/Runaway Vehicle: 1326
+Accelerator Defective: 1142
+Cell Phone (hand-held): 673
+Cell Phone (hands-free): 318
+Tow Hitch Defective: 242
+Other Lighting Defects: 241
+Tinted Windows: 201
+Headlights Defective: 192
+Using On Board Navigation Device: 163
+Vehicle Vandalism: 145
+Eating or Drinking: 128
+Shoulders Defective/Improper: 102
+Windshield Inadequate: 85
+Texting: 53
+Listening/Using Headphones: 35
+--- vehicle type 60 อันดับแรก
+STATION WAGON/SPORT UTILITY VEHICLE: 1140408
+SEDAN: 1084903
+PASSENGER VEHICLE: 769982
+TAXI: 150654
+UNKNOWN: 119389
+PICK-UP TRUCK: 94743
+VAN: 68002
+BUS: 65724
+BICYCLE: 64442
+BOX TRUCK: 52007
+OTHER: 45949
+LARGE COM VEH(6 OR MORE TIRES): 28596
+SMALL COM VEH(4 TIRES): 26679
+MOTORCYCLE: 22708
+TRACTOR TRUCK DIESEL: 20336
+LIVERY VEHICLE: 19426
+AMBULANCE: 11546
+E-BIKE: 8618
+DUMP: 7890
+CONVERTIBLE: 6358
+E-SCOOTER: 5618
+FLAT BED: 4955
+GARBAGE OR REFUSE: 4319
+MOPED: 4038
+CARRY ALL: 3907
+TRACTOR TRUCK GASOLINE: 3201
+TOW TRUCK / WRECKER: 2616
+FIRE TRUCK: 2192
+CHASSIS CAB: 1677
+TANKER: 1564
+MOTORSCOOTER: 1524
+MOTORBIKE: 1161
+CONCRETE MIXER: 1032
+REFRIGERATED VAN: 1000
+TRAILER: 871
+SCOOTER: 703
+ARMORED TRUCK: 644
+TRUCK: 638
+FLAT RACK: 635
+BEVERAGE TRUCK: 600
+3-DOOR: 579
+LIMO: 441
+SCHOOL BUS: 431
+LIFT BOOM: 403
+STAKE OR RACK: 328
+FDNY: 326
+PEDICAB: 320
+MULTI-WHEELED VEHICLE: 239
+TRACT: 214
+SNOW PLOW: 197
+USPS: 191
+OPEN BODY: 183
+TOW TRUCK: 163
+AMBU: 162
+BULK AGRICULTURE: 160
+DELIV: 160
+FORKL: 156
+BOX T: 155
+SCOOT: 151
+SCHOO: 149
+
