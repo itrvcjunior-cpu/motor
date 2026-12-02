@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คู่มือการใช้งาน · NYC Road Safety Explorer</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .man { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; padding-block: 36px 24px; align-items: start; }
+  .toc { position: sticky; top: 16px; display: grid; gap: 2px; font-size: 14px; }
+  .toc a { text-decoration: none; color: var(--muted); padding: 7px 12px; border-radius: 8px; border-left: 3px solid transparent; }
+  .toc a:hover { background: var(--surface-2); color: var(--ink); border-left-color: var(--accent); }
+  .doc { max-width: 78ch; }
+  .doc h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.25; margin-bottom: 8px; }
+  .doc .sub { color: var(--muted); font-size: 16px; margin-bottom: 32px; }
+  .doc section { margin-top: 44px; scroll-margin-top: 20px; }
+  .doc h2 { font-size: 22px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); display: inline-block; }
+  .doc h3 { font-size: 17px; margin: 22px 0 6px; }
+  .doc p, .doc li { line-height: 1.75; }
+  .doc p { margin: 8px 0; }
+  .doc ol, .doc ul { padding-left: 1.4em; display: grid; gap: 6px; margin: 8px 0; }
+  .doc figure { margin: 18px 0; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--surface); box-shadow: var(--shadow); }
+  .doc figure img { display: block; width: 100%; height: auto; }
+  .doc figcaption { padding: 10px 14px; font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); }
+  .doc figure.narrow { max-width: 360px; }
+  .tipbox, .warnbox { border-radius: var(--r-s); padding: 12px 16px; margin: 14px 0; font-size: 15px; display: flex; gap: 12px; }
+  .tipbox { background: var(--surface-2); border-left: 4px solid var(--accent); }
+  .warnbox { background: color-mix(in srgb, var(--c-k) 10%, var(--surface)); border-left: 4px solid var(--c-k); }
+  .tipbox .ic, .warnbox .ic { margin-top: 3px; }
+  .doc table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin: 12px 0; display: block; overflow-x: auto; }
+  .doc th, .doc td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .doc th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
+  .doc kbd { font-family: inherit; font-size: 13px; padding: 1px 7px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; background: var(--surface); }
+  .doc code { font-size: 13.5px; background: var(--surface-2); padding: 1px 6px; border-radius: 5px; word-break: break-all; }
+  .doc pre { background: var(--asphalt); color: #E6EDF3; padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 13.5px; line-height: 1.6; }
+  .doc pre code { background: none; padding: 0; color: inherit; }
+  .doc details { border: 1px solid var(--line); border-radius: var(--r-s); padding: 0 14px; background: var(--surface); margin: 8px 0; }
+  .doc details summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+  .doc details p { color: var(--muted); }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+  @media (max-width: 860px) { .man { grid-template-columns: 1fr; gap: 16px; } .toc { position: static; grid-auto-flow: column; overflow-x: auto; padding-bottom: 6px; } .toc a { white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.700h.01"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5l10 17.5H2z"/><path d="M12 10v5M12 17.8h.01"/></symbol>
+</defs></svg>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" width="28" height="28" alt=""><span>NYC <b>Road Safety</b> Explorer</span></a>
+  <nav class="nav" aria-label="เมนู"><a href="index.html">กลับไปแดชบอร์ด</a></nav>
+</div></header>
+
+<div class="wrap man">
+  <nav class="toc" aria-label="สารบัญ">
+    <a href="#start">เริ่มต้นใช้งาน</a><a href="#screen">ส่วนต่างๆ ของหน้าจอ</a><a href="#filter">ตัวกรอง</a><a href="#trend">กราฟแนวโน้ม</a>
+    <a href="#when">เมื่อไหร่</a><a href="#where">แผนที่และเขต</a><a href="#who">รถและปัจจัย</a><a href="#share">แชร์มุมมอง</a>
+    <a href="#read">อ่านตัวเลขให้ถูก</a><a href="#mobile">ใช้บนมือถือ</a><a href="#faq">คำถามที่พบบ่อย</a><a href="#admin">สำหรับผู้ดูแล</a>
+  </nav>
+
+  <article class="doc">
+    <h1>คู่มือการใช้งาน</h1>
+    <p class="sub">สำรวจอุบัติเหตุถนนนิวยอร์ก 2012–2023 · อ่านประมาณ 10 นาที</p>
+
+    <section id="start">
+      <h2>เริ่มต้นใช้งาน</h2>
+      <p>แดชบอร์ดนี้ตอบคำถามสามข้อ: <b>เหตุเกิดเมื่อไหร่ เกิดที่ไหน และเกี่ยวข้องกับรถหรือปัจจัยอะไร</b> เปิดได้ในเบราว์เซอร์ทั่วไป (Chrome, Edge, Safari, Firefox รุ่นใหม่) ทั้งคอมพิวเตอร์และมือถือ ไม่ต้องติดตั้งหรือล็อกอิน</p>
+      <ol>
+        <li>เปิดลิงก์ของแดชบอร์ด จะเห็นข้อสรุปหลักที่ด้านบนสุด</li>
+        <li>เลื่อนลงมาที่แถบตัวกรอง (ปีและเขต) แล้วเลือกสิ่งที่สนใจ ทุกกราฟด้านล่างจะเปลี่ยนตามทันที</li>
+        <li>เลื่อนเมาส์ (หรือแตะบนมือถือ) ที่กราฟเพื่อดูตัวเลขจริง</li>
+      </ol>
+      <figure><img src="assets/shots/s-hero.png" alt="ส่วนหัวของแดชบอร์ด มีหัวข้อหลักและภาพถนนทางแยก" loading="lazy"><figcaption>ส่วนหัว: ข้อสรุปหลักหนึ่งประโยค และปุ่ม "เริ่มสำรวจ" กับ "คู่มือการใช้งาน"</figcaption></figure>
+    </section>
+
+    <section id="screen">
+      <h2>ส่วนต่างๆ ของหน้าจอ</h2>
+      <table>
+        <thead><tr><th>ส่วน</th><th>ทำอะไรได้</th></tr></thead>
+        <tbody>
+          <tr><td>แถบเมนูด้านบน</td><td>ข้ามไปแต่ละหัวข้อ, ปุ่ม "วิธีใช้" (ย่อ), ปุ่มสลับโหมดสว่าง/มืด</td></tr>
+          <tr><td>แถบตัวกรอง</td><td>เลือกช่วงปีและเขต แถบนี้ติดอยู่ด้านบนขณะเลื่อนหน้า บรรทัดใต้แถบสรุปว่ากำลังดูอะไรอยู่</td></tr>
+          <tr><td>ตัวเลขสรุป 4 กล่อง</td><td>เหตุ ผู้บาดเจ็บ ผู้เสียชีวิต (แยกคนเดินเท้า จักรยาน ผู้ขับขี่) และร้อยละเหตุที่มีผู้บาดเจ็บ พร้อมค่าเฉลี่ยทั้งชุดเพื่อเทียบ</td></tr>
+          <tr><td>ข้อค้นพบสำคัญ</td><td>สามการ์ดสรุป กดเพื่อกระโดดไปยังกราฟที่เกี่ยวข้อง</td></tr>
+          <tr><td>หัวข้อ แนวโน้ม / เมื่อไหร่ / ที่ไหน / ใคร-อะไร</td><td>กราฟและแผนที่ แต่ละหัวข้อมีปุ่มสลับมุมมองของตัวเอง</td></tr>
+          <tr><td>ข้อควรระวัง</td><td>รายการที่ต้องรู้ก่อนอ้างอิงตัวเลข ดูหัวข้อ "อ่านตัวเลขให้ถูก" ด้านล่าง</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="filter">
+      <h2>ตัวกรอง</h2>
+      <figure><img src="assets/shots/s-filters.png" alt="แถบตัวกรอง: เลือกปีเริ่ม ปีสิ้นสุด และเขต" loading="lazy"><figcaption>แถบตัวกรอง เลือกปีจากเมนู และกดชื่อเขตเพื่อกรอง กดซ้ำเพื่อยกเลิก</figcaption></figure>
+      <ul>
+        <li><b>ช่วงปี:</b> เลือก "ตั้งแต่ปี" และ "ถึงปี" ถ้าเลือกปีเริ่มมากกว่าปีสิ้นสุด ระบบจะปรับอีกช่องให้ตรงกันโดยอัตโนมัติ</li>
+        <li><b>เขต:</b> กดปุ่มเขตใดเขตหนึ่ง (หรือคลิกแถวเขตในกล่อง "เปรียบเทียบเขต") กดซ้ำหรือกด "ทุกเขต" เพื่อกลับ</li>
+        <li><b>ล้างตัวกรอง:</b> คืนทุกอย่างเป็นค่าเริ่มต้น (ทุกปี ทุกเขต) และรีเซ็ตแผนที่</li>
+      </ul>
+      <div class="tipbox"><svg class="ic"><use href="#i-info"/></svg><div>ปี 2012 เริ่มเก็บข้อมูลเดือนกรกฎาคม และปี 2023 มีข้อมูลถึง 13 ตุลาคม ระบบแสดงเตือนในรายการปี เมื่อเลือกช่วงที่มีสองปีนี้ ยอดรวมจะน้อยกว่าที่ควร</div></div>
+    </section>
+
+    <section id="trend">
+      <h2>กราฟแนวโน้ม</h2>
+      <figure><img src="assets/shots/s-trend-tip.png" alt="กราฟเส้นรายเดือนของเหตุและผู้บาดเจ็บ พร้อมกล่องค่าเมื่อเลื่อนเมาส์" loading="lazy"><figcaption>เส้นน้ำเงิน = เหตุต่อเดือน เส้นส้ม = ผู้บาดเจ็บต่อเดือน แถบเทา = ช่วงโควิด-19 เลื่อนเมาส์เพื่อดูค่าของแต่ละเดือน</figcaption></figure>
+      <h3>ลากเพื่อเลือกช่วงปี</h3>
+      <p>กดค้างบนกราฟแล้วลากไปทางขวา ปล่อยเมาส์ ระบบจะตั้ง "ตั้งแต่ปี / ถึงปี" ให้ตรงกับช่วงที่ลาก (นับเป็นปีเต็ม) ช่วงที่เลือกจะมีแถบสีเหลืองคลุมไว้ และทุกส่วนของหน้าจะเปลี่ยนตาม</p>
+      <figure><img src="assets/shots/s-trend-brush.png" alt="กราฟแนวโน้มหลังลากเลือกช่วงปี มีแถบเหลือง" loading="lazy"><figcaption>หลังลากเลือกช่วงปี แถบเหลืองแสดงช่วงที่เลือก</figcaption></figure>
+      <h3>สลับมุมมอง</h3>
+      <ul>
+        <li><b>เหตุ เทียบ ผู้บาดเจ็บ:</b> ดูสองเส้นบนแกนเดียวกัน ใช้เห็นว่าเหตุลดลงมากกว่าผู้บาดเจ็บ</li>
+        <li><b>ผู้เสียชีวิต:</b> เส้นจางคือรายเดือน (ผันผวน) เส้นหนาคือค่าเฉลี่ยเคลื่อนที่ 12 เดือน</li>
+      </ul>
+      <p>ใต้กราฟมีสรุปเทียบปี 2022 กับ 2019 และปุ่ม <b>CSV</b> ดาวน์โหลดข้อมูลรายเดือนของมุมมองปัจจุบัน (เปิดใน Excel ได้ ภาษาไทยไม่เพี้ยน)</p>
+    </section>
+
+    <section id="when">
+      <h2>เมื่อไหร่</h2>
+      <figure><img src="assets/shots/s-when.png" alt="กราฟแท่งรายชั่วโมง และแผนภูมิความร้อนวันกับชั่วโมง" loading="lazy"><figcaption>ซ้าย: ตัวชี้วัดรายชั่วโมง ขวา: จำนวนเหตุแยกวันและชั่วโมง (สีเข้ม = มาก)</figcaption></figure>
+      <p>ปุ่มด้านบนขวาเลือกตัวชี้วัดของกราฟรายชั่วโมง:</p>
+      <table>
+        <thead><tr><th>ตัวชี้วัด</th><th>ใช้ตอบคำถาม</th></tr></thead>
+        <tbody>
+          <tr><td><span class="sw" style="background:var(--c-n)"></span>จำนวนเหตุ</td><td>ชั่วโมงไหนที่มีเหตุเกิดมากที่สุด (ช่วงเร่งด่วน)</td></tr>
+          <tr><td><span class="sw" style="background:var(--c-i)"></span>% มีผู้บาดเจ็บ</td><td>เมื่อเกิดเหตุแล้ว โอกาสมีคนเจ็บชั่วโมงไหนสูงสุด</td></tr>
+          <tr><td><span class="sw" style="background:var(--c-k)"></span>เสียชีวิต/1,000 เหตุ</td><td>เมื่อเกิดเหตุแล้ว ชั่วโมงไหนร้ายแรงที่สุด (ตี 3–5 สูงสุด)</td></tr>
+        </tbody>
+      </table>
+      <p>แท่งสีเข้มคือสามชั่วโมงที่สูงที่สุด (ชั่วโมงที่ข้อมูลน้อยเกินไปจะไม่ถูกจัดอันดับ) เส้นประคือค่าเฉลี่ยของช่วงที่เลือก</p>
+      <div class="warnbox"><svg class="ic"><use href="#i-warn"/></svg><div>เวลาในต้นฉบับถูกปัดเป็นนาทีกลมๆ (76% ลงท้าย 0 หรือ 5) แดชบอร์ดจึงแสดงเฉพาะระดับชั่วโมง</div></div>
+    </section>
+
+    <section id="where">
+      <h2>แผนที่และเขต</h2>
+      <figure><img src="assets/shots/s-map-zoom.png" alt="แผนที่ซูมเข้าพร้อมจุดผู้เสียชีวิตคนเดินเท้าและจักรยาน" loading="lazy"><figcaption>แผนที่ในชั้น "คนเดินเท้า/จักรยานเสียชีวิต" ซูมเข้า วงแดงยิ่งใหญ่ = จำนวนยิ่งมาก</figcaption></figure>
+      <h3>การใช้แผนที่</h3>
+      <ul>
+        <li><b>ชั้นข้อมูล:</b> ความหนาแน่นของเหตุ / ผู้เสียชีวิต / คนเดินเท้า-จักรยานเสียชีวิต</li>
+        <li><b>ช่วงเวลา:</b> ทั้งหมด / ถึงปี 2019 / 2020 เป็นต้นไป (แผนที่แยกได้เท่านี้)</li>
+        <li><b>ซูมและเลื่อน:</b> ปุ่ม <kbd>+</kbd> <kbd>−</kbd> หรือกด <kbd>Ctrl</kbd> ค้างแล้วเลื่อนล้อเมาส์ ลากเพื่อเลื่อนแผนที่ ปุ่มลูกศรวนคือกลับมุมมองเดิม</li>
+        <li><b>ชี้ที่ช่อง:</b> ดูจำนวนเหตุ ผู้บาดเจ็บ และผู้เสียชีวิตของพื้นที่นั้น (ประมาณ 330 × 340 เมตร)</li>
+      </ul>
+      <p>แผนที่ไม่กรองตามเขตและปี เพราะข้อมูลแผนที่ถูกรวมไว้ล่วงหน้าเป็นก่อน/หลังปี 2020 และไม่แสดงเหตุที่ไม่มีพิกัด (ราว 12%)</p>
+      <h3>เปรียบเทียบเขต</h3>
+      <p>กล่องทางขวาของแผนที่แสดงทุกเขตของช่วงปีที่เลือก (ไม่ถูกกรองด้วยเขต) คลิกแถวใดเพื่อกรองทั้งหน้าด้วยเขตนั้น <b>เป็นจำนวนเหตุ ไม่ใช่อัตราต่อประชากร</b> จึงไม่ควรใช้จัดอันดับว่าเขตไหนอันตรายที่สุด</p>
+    </section>
+
+    <section id="who">
+      <h2>รถและปัจจัย</h2>
+      <figure><img src="assets/shots/s-who.png" alt="รายการจัดอันดับประเภทรถ ปัจจัย และกราฟเส้นขนาดเล็กของยานพาหนะแต่ละประเภท" loading="lazy"><figcaption>รายการจัดอันดับประเภทรถและปัจจัยของรถคันที่ 1 และกราฟเส้นรายปีของยานพาหนะแต่ละประเภท</figcaption></figure>
+      <p>ปุ่ม "จัดเรียงตาม" มีสามแบบ: <b>พบบ่อยที่สุด</b> (จำนวนเหตุ), <b>% มีผู้บาดเจ็บสูงสุด</b> และ <b>เสียชีวิต/1,000 เหตุสูงสุด</b> เมื่อเรียงตามอัตรา รายการที่มีเหตุน้อยกว่า 300 ในช่วงที่เลือกจะถูกซ่อน เพราะอัตราไม่เสถียร</p>
+      <p>กราฟเส้นขนาดเล็กด้านล่างแสดงจำนวนเหตุรายปีของจักรยานไฟฟ้า สกูตเตอร์ จักรยาน มอเตอร์ไซค์ แท็กซี่ และรถบัส แต่ละช่องใช้สเกลของตัวเอง แถบเหลืองคือช่วงปีที่เลือก วงกลมโปร่งคือปีที่ไม่เต็มปี</p>
+      <div class="tipbox"><svg class="ic"><use href="#i-info"/></svg><div>"PASSENGER VEHICLE" เป็นหมวดกว้างในต้นฉบับ (รวมเก๋งและ SUV) จึงถูกแยกจาก "เก๋ง" และ "SUV" ไม่ได้ ชื่อปัจจัยแสดงทั้งภาษาไทยและภาษาอังกฤษตามต้นฉบับ</div></div>
+    </section>
+
+    <section id="share">
+      <h2>แชร์มุมมอง</h2>
+      <p>ทุกครั้งที่เปลี่ยนตัวกรองหรือปุ่มสลับ ที่อยู่ในเบราว์เซอร์จะเปลี่ยนตาม เช่น <code>…/index.html?y=2019-2022&amp;b=2&amp;hour=k</code> ให้คัดลอกลิงก์นี้ส่งให้ผู้อื่น เขาจะเห็นมุมมองเดียวกัน</p>
+      <table>
+        <thead><tr><th>พารามิเตอร์</th><th>ความหมาย</th><th>ค่าที่ใช้ได้</th></tr></thead>
+        <tbody>
+          <tr><td><code>y</code></td><td>ช่วงปี</td><td>เช่น <code>2019-2022</code></td></tr>
+          <tr><td><code>b</code></td><td>เขต</td><td>0 บรุกลิน, 1 ควีนส์, 2 แมนฮัตตัน, 3 บรองซ์, 4 สเตเทนไอแลนด์, 5 ไม่ทราบเขต</td></tr>
+          <tr><td><code>trend</code></td><td>มุมมองแนวโน้ม</td><td><code>cmp</code>, <code>kill</code></td></tr>
+          <tr><td><code>hour</code></td><td>ตัวชี้วัดรายชั่วโมง</td><td><code>n</code>, <code>ic</code>, <code>k</code></td></tr>
+          <tr><td><code>rank</code></td><td>จัดเรียงรายการ</td><td><code>n</code>, <code>ic</code>, <code>k</code></td></tr>
+          <tr><td><code>layer</code>, <code>period</code></td><td>ชั้นและช่วงเวลาของแผนที่</td><td><code>n</code>/<code>k</code>/<code>vk</code> และ <code>all</code>/<code>pre</code>/<code>post</code></td></tr>
+          <tr><td><code>theme</code></td><td>โหมดสี</td><td><code>light</code>, <code>dark</code></td></tr>
+        </tbody>
+      </table>
+      <p>การสลับโหมดสว่าง/มืดด้วยปุ่มที่มุมขวาบนจะถูกจำไว้ในเครื่องของคุณ</p>
+    </section>
+
+    <section id="read">
+      <h2>อ่านตัวเลขให้ถูก</h2>
+      <figure><img src="assets/shots/s-caveats.png" alt="รายการข้อควรระวังของข้อมูล" loading="lazy"><figcaption>ส่วน "ข้อควรระวัง" ท้ายหน้า กดหัวข้อเพื่อขยายอ่าน</figcaption></figure>
+      <ul>
+        <li><b>เหตุลดลงหลังปี 2020 ไม่ได้แปลว่าปลอดภัยขึ้น:</b> เหตุเล็กที่ไม่มีผู้บาดเจ็บถูกบันทึกน้อยลง ผู้บาดเจ็บลดลงราว 15% และผู้เสียชีวิตต่อปีไม่ลด (ข้อสันนิษฐาน ยังไม่ยืนยันกับ NYPD) ควรใช้ "ผู้บาดเจ็บ" หรือ "ผู้เสียชีวิต" เป็นตัวชี้วัดข้ามปี 2020</li>
+        <li><b>"ไม่ทราบเขต" ไม่ใช่ตัวอย่างสุ่ม:</b> ต้นฉบับไม่ระบุเขต 31% ผมกู้คืนจากพิกัดและชื่อถนนราว 15% (ถูก 99.9% เมื่อทดสอบ) ที่เหลือ 15.6% ยังไม่ทราบเขต และกลุ่มนี้มีอัตราเสียชีวิตสูงกว่า</li>
+        <li><b>ไม่มีตัวหาร:</b> ไม่มีข้อมูลประชากรหรือปริมาณจราจร ตัวเลขเป็น "จำนวนเหตุ" ไม่ใช่ "ความเสี่ยงต่อการเดินทางหนึ่งครั้ง"</li>
+        <li><b>กลุ่มเล็ก อัตราแกว่ง:</b> อัตราของรายการที่มีเหตุน้อยจะผันผวน ดูจำนวนเหตุ (N) ใน tooltip ก่อนสรุป</li>
+        <li><b>ปีที่ไม่เต็มปี:</b> 2012 และ 2023 ไม่ควรเทียบยอดรวมกับปีอื่น</li>
+      </ul>
+    </section>
+
+    <section id="mobile">
+      <h2>ใช้บนมือถือ</h2>
+      <figure class="narrow"><img src="assets/shots/s-mobile-top.png" alt="หน้าจอมือถือ" loading="lazy"><figcaption>บนมือถือ เมนูหลักถูกซ่อน ปุ่มส่วนหัวเหลือแต่ไอคอน และการ์ดเรียงเป็นคอลัมน์เดียว</figcaption></figure>
+      <ul>
+        <li>แตะที่กราฟแทนการเลื่อนเมาส์ เพื่อดูตัวเลข แตะนอกกราฟเพื่อปิด</li>
+        <li>แถวปุ่มเขตเลื่อนไปทางซ้าย-ขวาได้</li>
+        <li>แผนที่: ใช้ปุ่ม + − ซูม เมื่อซูมแล้วใช้นิ้วลากเพื่อเลื่อนแผนที่ (ก่อนซูม การเลื่อนแนวตั้งยังเลื่อนหน้าได้ตามปกติ)</li>
+        <li>การลากเลือกช่วงปีบนกราฟอาจไม่สะดวกบนจอสัมผัส ให้ใช้เมนู "ตั้งแต่ปี / ถึงปี" แทน</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>คำถามที่พบบ่อย</h2>
+      <details><summary>ตัวเลขไม่ตรงกับที่เห็นในแหล่งอื่น ทำไม?</summary><p>ข้อมูลนี้ผ่านการทำความสะอาด (ลบพิกัดผิด รวมชื่อที่สะกดต่างกัน กู้คืนเขต) และเดือนล่าสุดไม่เต็มเดือน ดูรายละเอียดในพจนานุกรมข้อมูลของโครงการ นอกจากนี้ยังไม่ได้เทียบกับต้นฉบับจากแหล่งทางการ ตรวจสอบก่อนอ้างอิงต่อสาธารณะ</p></details>
+      <details><summary>ทำไมแผนที่ไม่เปลี่ยนเมื่อเลือกเขตหรือปี?</summary><p>แผนที่ใช้ข้อมูลที่รวมไว้ล่วงหน้าเป็นช่องพื้นที่ ใช้ปุ่ม "ช่วงเวลา" ของแผนที่เอง (ทั้งหมด / ถึง 2019 / 2020 เป็นต้นไป)</p></details>
+      <details><summary>กราฟไม่ขึ้น หน้าเว็บว่าง</summary><p>ตรวจว่าเบราว์เซอร์เปิด JavaScript และเป็นรุ่นล่าสุด (เว็บใช้ฟีเจอร์ CSS ใหม่ เช่น color-mix) ลองรีเฟรชแบบล้างแคช (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>) ถ้าเปิดจากไฟล์ในเครื่อง ให้เปิดไฟล์ <code>index.html</code> ในโฟลเดอร์ <code>docs</code> โดยตรง</p></details>
+      <details><summary>ฟอนต์ภาษาไทยดูต่างจากภาพตัวอย่าง</summary><p>เว็บโหลดฟอนต์ IBM Plex Sans Thai จาก Google Fonts ถ้าออฟไลน์จะใช้ฟอนต์สำรองของเครื่อง (Leelawadee UI, Tahoma) ข้อมูลและฟังก์ชันไม่ได้รับผลกระทบ</p></details>
+      <details><summary>ใช้ตัวเลขในรายงานหรืองานนำเสนอได้ไหม?</summary><p>ได้ โดยระบุที่มา ช่วงปี และข้อจำกัดที่เกี่ยวข้อง (โดยเฉพาะการเปรียบเทียบหลังปี 2020 และเขตที่ไม่ทราบ) ใช้ปุ่ม CSV ในกราฟแนวโน้มและลิงก์แชร์มุมมองเป็นแหล่งอ้างอิง</p></details>
+    </section>
+
+    <section id="admin">
+      <h2>สำหรับผู้ดูแล</h2>
+      <h3>เผยแพร่ผ่าน GitHub Pages</h3>
+      <ol>
+        <li>push โฟลเดอร์โปรเจกต์ขึ้น repo (<code>git push -u origin main</code>)</li>
+        <li>บน GitHub ไปที่ <b>Settings → Pages</b> เลือก <b>Deploy from a branch</b>, Branch = <code>main</code>, Folder = <code>/docs</code> แล้วกด Save</li>
+        <li>รอ 1–2 นาที ลิงก์จะเป็นรูปแบบ <code>https://&lt;ชื่อผู้ใช้&gt;.github.io/&lt;ชื่อ repo&gt;/</code></li>
+      </ol>
+      <div class="warnbox"><svg class="ic"><use href="#i-warn"/></svg><div>GitHub Pages บน repo แบบ private ต้องใช้แพ็กเกจที่เสียเงิน ถ้าไม่ต้องการเปิดสาธารณะให้ตรวจแผนบัญชีก่อน</div></div>
+      <h3>ปรับปรุงข้อมูล</h3>
+      <p>เมื่อมีไฟล์ต้นฉบับใหม่ ให้รันตามลำดับ (Windows PowerShell 5.1 ในโฟลเดอร์โปรเจกต์):</p>
+<pre><code>powershell -File scripts\clean_collisions.ps1
+powershell -File scripts\build_site_data.ps1</code></pre>
+      <p>สคริปต์แรกสร้างไฟล์ที่ทำความสะอาดแล้วใน <code>cleaned\</code> สคริปต์ที่สองสร้างข้อมูลสำหรับเว็บใน <code>docs\data\</code> จากนั้น commit และ push ผลลัพธ์</p>
+      <h3>โครงสร้างไฟล์ของเว็บ</h3>
+<pre><code>docs/
+  index.html        หน้าแดชบอร์ด
+  manual.html       คู่มือนี้
+  css/style.css     สไตล์ (ตัวแปรสีอยู่ต้นไฟล์)
+  js/app.js         ตรรกะ ตัวกรอง กราฟ แผนที่
+  data/cube.js      ข้อมูลรวมหลายมิติ (ปี × เดือน × เขต ฯลฯ)
+  data/map.js       ข้อมูลแผนที่ (ช่องพื้นที่)
+  vendor/d3.min.js  ไลบรารีกราฟ (d3 v7)
+  assets/           ไอคอนและภาพหน้าจอ</code></pre>
+      <h3>เมื่อพบปัญหา</h3>
+      <table>
+        <thead><tr><th>อาการ</th><th>สาเหตุที่พบบ่อย</th></tr></thead>
+        <tbody>
+          <tr><td>หน้า Pages ขึ้น 404</td><td>ยังไม่ได้ตั้ง Folder เป็น <code>/docs</code> หรือยังไม่ได้ push ไฟล์</td></tr>
+          <tr><td>กราฟว่าง</td><td>ไฟล์ใน <code>docs/data/</code> ไม่ถูก commit (ตรวจ <code>.gitignore</code>) หรือ path ผิด</td></tr>
+          <tr><td>ไฟล์ใหญ่เกิน 100 MB ถูกปฏิเสธ</td><td>ไฟล์ CSV ใหญ่ต้องไม่ขึ้น repo (กันไว้ใน <code>.gitignore</code> แล้ว)</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </article>
+</div>
+
+<footer class="foot"><div class="wrap foot-in"><p class="foot-links"><a href="index.html">กลับไปแดชบอร์ด</a> · <a href="https://github.com/itrvcjunior-cpu/motor">ซอร์สโค้ดบน GitHub</a></p></div></footer>
+</body>
+</html>

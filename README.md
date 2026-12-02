@@ -49,8 +49,18 @@ cleaned/data_dictionary.csv      พจนานุกรมข้อมูล (
 scripts/explore_collisions.ps1   สคริปต์สำรวจข้อมูล (EDA) -> cleaned/eda_results.txt
 รายงานการสำรวจข้อมูล.md            แนวโน้ม ค่าผิดปกติ และความสัมพันธ์ระหว่างตัวแปร
 แนวทางการแสดงข้อมูล.md             รูปแบบกราฟที่เสนอสำหรับแต่ละหัวข้อ
+scripts/build_site_data.ps1      สร้างข้อมูลหลายมิติสำหรับเว็บ -> docs/data/
+docs/                            เว็บแดชบอร์ด คู่มือ และพรีเซนเตชัน (GitHub Pages)
+dashboard_data/                  ข้อมูลสรุปเวอร์ชันแรก (ใช้กับแดชบอร์ดบน Claude Artifact)
 ```
 ไฟล์ข้อมูล CSV (ต้นฉบับ 432 MB และไฟล์สะอาด 416 MB) **ไม่ได้อยู่ใน repo นี้** เพราะ GitHub จำกัดไฟล์ละ 100 MB
+
+## เว็บแดชบอร์ด (เปิดผ่าน GitHub Pages)
+โฟลเดอร์ `docs/` คือเว็บ static ที่ตอบสนองต่อตัวกรอง (ปี เขต) ทุกกราฟ มีแผนที่ซูมได้ ลากเลือกช่วงปีบนกราฟ ลิงก์แชร์มุมมอง โหมดสว่าง/มืด และใช้ได้บนมือถือ
+- ทดสอบในเครื่อง: เปิด `docs/index.html` ในเบราว์เซอร์ได้โดยตรง (ไม่ต้องมีเซิร์ฟเวอร์)
+- เผยแพร่: push ขึ้น GitHub แล้วไปที่ Settings → Pages → Deploy from a branch → Branch `main`, Folder `/docs`
+- คู่มือการใช้งาน: `docs/manual.html` · พรีเซนเตชัน (กระบวนการคิด วิธีนำเสนอ ข้อเสนอต่อ): `docs/presentation.pptx`
+- สร้างข้อมูลของเว็บใหม่: `powershell -File scripts\build_site_data.ps1` (อ่านจากไฟล์สะอาด เขียนที่ `docs/data/`)
 
 ## วิธีสร้างไฟล์สะอาดใหม่
 1. วางไฟล์ต้นฉบับ `Motor_Vehicle_Collisions.csv` ไว้ในโฟลเดอร์หลัก

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สำรวจอุบัติเหตุถนนนิวยอร์ก 2012–2023</title>
+<meta name="description" content="แดชบอร์ดโต้ตอบจากข้อมูลอุบัติเหตุรถยนต์ในนิวยอร์ก 2 ล้านเหตุการณ์ เลือกช่วงปีและเขตเพื่อดูแนวโน้ม ช่วงเวลา แผนที่ และประเภทรถที่เกี่ยวข้อง">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var q=new URLSearchParams(location.search).get('theme');var t=q||localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 13l1.9-5.2A2 2 0 0 1 7.8 6.5h8.4a2 2 0 0 1 1.9 1.3L20 13v4a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-9v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13h16"/><circle cx="7.6" cy="14.6" r=".7"/><circle cx="16.4" cy="14.6" r=".7"/></symbol>
+    <symbol id="i-taxi" viewBox="0 0 24 24"><path d="M4 14l1.8-5A2 2 0 0 1 7.7 7.7h8.6a2 2 0 0 1 1.9 1.3L20 14v4a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-9v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M10 4.5h4v3.2h-4z"/><path d="M4 14h16"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="14" rx="2"/><path d="M4 10.5h16M7 17.5v2.5M17 17.5v2.5"/><circle cx="8" cy="14" r=".8"/><circle cx="16" cy="14" r=".8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h11v10h-11zM13.5 9.5h4l3.5 3.2v3.8h-7.5z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-van" viewBox="0 0 24 24"><path d="M3 7.5h11.5l5 4V17H3z"/><path d="M14.5 7.5v4H19.5M3 11.5h11.5"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="16" r="3.6"/><circle cx="18" cy="16" r="3.6"/><path d="M6 16l4.2-7.2h4.6L18 16M10.2 8.8L13 16M9 6.2h3"/></symbol>
+    <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.8" cy="16.2" r="3"/><circle cx="18.2" cy="16.2" r="3"/><path d="M5.8 16.2h5l2.6-5.4h-3.6M14.5 8.2h3l1 3.4M11 16.2l3.2-5"/></symbol>
+    <symbol id="i-scooter" viewBox="0 0 24 24"><circle cx="6.5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6.5 18H15l3-12.5h-3.2M8.8 18"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2"/><path d="M12 8v6M7.8 11.2L12 9.8l4.2 1.4M12 14l-3 6.5M12 14l3 6.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4 8.2 8.2 0 1 0 20 14.6z"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5l10 17.5H2z"/><path d="M12 10v5M12 17.8h.01"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.8v8.4M7.8 12h8.4"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2.5c2.2 3 3.2 5 0 8.2-3.2-3.2-2.2-5.2 0-8.2z"/><rect x="8.5" y="12" width="7" height="9" rx="1"/></symbol>
+    <symbol id="i-pct" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7.2" r="2"/><circle cx="17" cy="16.8" r="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6 7-11.5a7 7 0 0 0-14 0c0 5.500 7 11.500 7 11.500z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-5M12 16V8M16 16v-8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.700h.01"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11L12 15.500 16.500 11M5 20h14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.300 5.700M4 4.500V11h6.500"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M5.300 18.700l1.800-1.800M16.900 7.100l1.800-1.800"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="หน้าแรก">
+      <img src="assets/favicon.svg" width="28" height="28" alt="">
+      <span>NYC <b>Road Safety</b> Explorer</span>
+    </a>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#trend">แนวโน้ม</a>
+      <a href="#when">เมื่อไหร่</a>
+      <a href="#where">ที่ไหน</a>
+      <a href="#who">ใคร/อะไร</a>
+      <a href="#caveats">ข้อควรระวัง</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn ghost" id="btn-help" type="button"><svg class="ic"><use href="#i-info"/></svg><span>วิธีใช้</span></button>
+      <button class="btn ghost icon" id="btn-theme" type="button" aria-label="สลับโหมดสว่าง/มืด"><svg class="ic"><use href="#i-moon"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">ข้อมูลเหตุชนจริง 2,034,019 เหตุการณ์ · ก.ค. 2012 – ต.ค. 2023</p>
+        <h1>ถนนนิวยอร์กปลอดภัยขึ้นจริงหรือ?<br><span>ตัวเลขบอกว่าเหตุลดลง แต่คนเจ็บไม่ได้ลด</span></h1>
+        <p class="lede">เลือกช่วงปีและเขตที่สนใจ แล้วดูว่าเหตุเกิดเมื่อไหร่ ที่ไหน กับรถประเภทใด และเหตุแบบไหนร้ายแรงที่สุด ทุกกราฟตอบสนองตัวกรองด้านล่างทันที</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#filters">เริ่มสำรวจ</a>
+          <a class="btn ghost" href="manual.html">คู่มือการใช้งาน</a>
+        </div>
+      </div>
+      <figure class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 300" role="presentation">
+          <rect width="420" height="300" rx="18" class="art-bg"/>
+          <g class="art-blocks">
+            <rect x="14" y="14" width="150" height="104" rx="8"/><rect x="256" y="14" width="150" height="104" rx="8"/>
+            <rect x="14" y="182" width="150" height="104" rx="8"/><rect x="256" y="182" width="150" height="104" rx="8"/>
+          </g>
+          <rect x="0" y="126" width="420" height="48" class="art-road"/>
+          <rect x="172" y="0" width="76" height="300" class="art-road"/>
+          <g class="art-dash"><path d="M0 150H172M248 150H420M210 0V126M210 174V300"/></g>
+          <g class="art-cross">
+            <path d="M178 128v44M188 128v44M198 128v44M222 128v44M232 128v44M242 128v44"/>
+            <path d="M174 132h72M174 142h72M174 158h72M174 168h72" opacity=".0"/>
+          </g>
+          <g class="art-taxi"><rect x="40" y="132" width="52" height="22" rx="6"/><rect x="58" y="127" width="14" height="6" rx="2"/><circle cx="52" cy="156" r="4"/><circle cx="80" cy="156" r="4"/></g>
+          <g class="art-car"><rect x="318" y="158" width="52" height="22" rx="6"/><circle cx="330" cy="182" r="4"/><circle cx="358" cy="182" r="4"/></g>
+          <g class="art-bike"><circle cx="196" cy="62" r="5"/><circle cx="214" cy="62" r="5"/><path d="M196 62l7-12h8l3 12M203 50l5 12" /></g>
+          <g class="art-alert"><circle cx="210" cy="150" r="22"/><path d="M210 140v12M210 158h.01"/></g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="filters-bar" id="filters" aria-label="ตัวกรองข้อมูล">
+    <div class="wrap fb-in">
+      <div class="fgroup">
+        <label for="y0">ตั้งแต่ปี</label>
+        <select id="y0"></select>
+        <label for="y1">ถึงปี</label>
+        <select id="y1"></select>
+      </div>
+      <div class="fgroup chips" id="chips" role="group" aria-label="เลือกเขต"></div>
+      <button class="btn ghost" id="btn-reset" type="button"><svg class="ic"><use href="#i-reset"/></svg><span>ล้างตัวกรอง</span></button>
+    </div>
+    <div class="wrap fb-sum"><p id="summary" aria-live="polite"></p></div>
+  </section>
+
+  <section class="wrap kpis" aria-label="ตัวเลขสรุปของช่วงที่เลือก">
+    <article class="kpi"><svg class="ic kc-n"><use href="#i-car"/></svg><div><p class="k-l">เหตุทั้งหมด</p><p class="k-v" id="k-n">–</p><p class="k-s" id="k-n-s"></p></div></article>
+    <article class="kpi"><svg class="ic kc-i"><use href="#i-plus"/></svg><div><p class="k-l">ผู้บาดเจ็บ</p><p class="k-v" id="k-inj">–</p><p class="k-s" id="k-inj-s"></p></div></article>
+    <article class="kpi"><svg class="ic kc-k"><use href="#i-flame"/></svg><div><p class="k-l">ผู้เสียชีวิต</p><p class="k-v" id="k-k">–</p><p class="k-s" id="k-k-s"></p></div></article>
+    <article class="kpi"><svg class="ic kc-p"><use href="#i-pct"/></svg><div><p class="k-l">เหตุที่มีผู้บาดเจ็บ</p><p class="k-v" id="k-pct">–</p><p class="k-s" id="k-pct-s"></p></div></article>
+  </section>
+
+  <section class="wrap findings" aria-label="ข้อค้นพบสำคัญ">
+    <a class="finding" href="#trend"><svg class="ic"><use href="#i-chart"/></svg><div><h3>เหตุลดครึ่ง ผู้บาดเจ็บลดน้อย</h3><p>หลังปี 2020 เหตุที่ไม่มีผู้บาดเจ็บหายไปมาก สัดส่วนเหตุเจ็บเพิ่มจาก 1 ใน 5 เป็นกว่า 1 ใน 3</p></div></a>
+    <a class="finding" href="#when"><svg class="ic"><use href="#i-moon"/></svg><div><h3>กลางคืนอันตรายกว่าที่เห็น</h3><p>ตี 3–4 เหตุมีน้อย แต่อัตราเสียชีวิตสูงกว่ากลางวันราว 6–8 เท่า</p></div></a>
+    <a class="finding" href="#who"><svg class="ic"><use href="#i-bike"/></svg><div><h3>รถเล็กและจักรยานเสี่ยงสุด</h3><p>เหตุที่มีมอเตอร์ไซค์ จักรยาน e-bike มีผู้บาดเจ็บ 57–88% เทียบ 22% ของเหตุรวม</p></div></a>
+  </section>
+
+  <section class="wrap sec" id="trend">
+    <header class="sec-h">
+      <div><h2>แนวโน้ม: เหตุกับผู้บาดเจ็บเดินคนละทาง</h2><p class="sec-lead">ลากบนกราฟเพื่อเลือกช่วงปี ระบบจะปรับทุกส่วนของหน้านี้ตามช่วงที่ลาก</p></div>
+      <div class="seg" role="group" aria-label="มุมมองแนวโน้ม">
+        <button type="button" data-trend="cmp" aria-pressed="true">เหตุ เทียบ ผู้บาดเจ็บ</button>
+        <button type="button" data-trend="kill" aria-pressed="false">ผู้เสียชีวิต</button>
+      </div>
+    </header>
+    <div class="card"><div class="chart" id="chart-trend"></div>
+      <div class="card-foot"><p class="insight" id="ins-trend"></p><button class="btn ghost sm" data-csv="trend" type="button"><svg class="ic"><use href="#i-download"/></svg><span>CSV</span></button></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="when">
+    <header class="sec-h">
+      <div><h2>เมื่อไหร่: ชั่วโมงเร่งด่วนกับชั่วโมงอันตราย</h2><p class="sec-lead">ชั่วโมงที่เหตุมากที่สุดไม่ใช่ชั่วโมงที่ร้ายแรงที่สุด ลองสลับตัวชี้วัดดู</p></div>
+      <div class="seg" role="group" aria-label="ตัวชี้วัดรายชั่วโมง">
+        <button type="button" data-hour="n" aria-pressed="true">จำนวนเหตุ</button>
+        <button type="button" data-hour="ic" aria-pressed="false">% มีผู้บาดเจ็บ</button>
+        <button type="button" data-hour="k" aria-pressed="false">เสียชีวิต/1,000 เหตุ</button>
+      </div>
+    </header>
+    <div class="grid2">
+      <div class="card"><h3 class="card-t"><svg class="ic"><use href="#i-clock"/></svg>รายชั่วโมง</h3><div class="chart" id="chart-hour"></div><p class="insight" id="ins-hour"></p></div>
+      <div class="card"><h3 class="card-t"><svg class="ic"><use href="#i-sun"/></svg>วัน × ชั่วโมง (จำนวนเหตุ)</h3><div class="chart" id="chart-heat"></div><p class="insight" id="ins-heat"></p></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="where">
+    <header class="sec-h">
+      <div><h2>ที่ไหน: ถนนที่ประกอบเป็นเมือง</h2><p class="sec-lead">แต่ละช่องคือพื้นที่ประมาณ 330 × 340 เมตร ซูมและลากเพื่อดูรายละเอียด แผนที่แยกได้แค่ก่อนและหลังปี 2020 และไม่กรองตามเขต</p></div>
+    </header>
+    <div class="grid-map">
+      <div class="card map-card">
+        <div class="map-ctl">
+          <div class="seg" role="group" aria-label="ชั้นข้อมูลแผนที่">
+            <button type="button" data-layer="n" aria-pressed="true">ความหนาแน่นของเหตุ</button>
+            <button type="button" data-layer="k" aria-pressed="false">ผู้เสียชีวิต</button>
+            <button type="button" data-layer="vk" aria-pressed="false">คนเดินเท้า/จักรยานเสียชีวิต</button>
+          </div>
+          <div class="seg" role="group" aria-label="ช่วงเวลาของแผนที่">
+            <button type="button" data-period="all" aria-pressed="true">ทั้งหมด</button>
+            <button type="button" data-period="pre" aria-pressed="false">ถึงปี 2019</button>
+            <button type="button" data-period="post" aria-pressed="false">2020 เป็นต้นไป</button>
+          </div>
+        </div>
+        <div class="map-box" id="map-box"><canvas id="map" role="img" aria-label="แผนที่ความหนาแน่นของเหตุชนในนิวยอร์ก"></canvas>
+          <div class="map-btns"><button type="button" id="z-in" aria-label="ซูมเข้า">+</button><button type="button" id="z-out" aria-label="ซูมออก">−</button><button type="button" id="z-reset" aria-label="รีเซ็ตมุมมอง"><svg class="ic"><use href="#i-reset"/></svg></button></div>
+          <div class="map-legend" id="map-legend"></div>
+        </div>
+        <p class="insight" id="ins-map"></p>
+      </div>
+      <div class="card"><h3 class="card-t"><svg class="ic"><use href="#i-pin"/></svg>เปรียบเทียบเขต (ช่วงปีที่เลือก)</h3><div id="boro-list" class="boro"></div><p class="note-s">คลิกที่แถวเพื่อกรองเขต ตารางนี้เป็น <b>จำนวนเหตุ ไม่ใช่อัตราต่อประชากร</b> จึงไม่ควรใช้จัดอันดับว่าเขตไหนอันตรายที่สุด</p></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="who">
+    <header class="sec-h">
+      <div><h2>ใคร/อะไร: รถและปัจจัยที่พบในเหตุ</h2><p class="sec-lead">รายการที่มีเหตุน้อยกว่า 300 เหตุในช่วงที่เลือกจะถูกซ่อนเมื่อจัดเรียงตามอัตรา เพราะอัตราไม่เสถียร</p></div>
+      <div class="seg" role="group" aria-label="จัดเรียงตาม">
+        <button type="button" data-rank="n" aria-pressed="true">พบบ่อยที่สุด</button>
+        <button type="button" data-rank="ic" aria-pressed="false">% มีผู้บาดเจ็บสูงสุด</button>
+        <button type="button" data-rank="k" aria-pressed="false">เสียชีวิต/1,000 เหตุสูงสุด</button>
+      </div>
+    </header>
+    <div class="grid2">
+      <div class="card"><h3 class="card-t"><svg class="ic"><use href="#i-car"/></svg>ประเภทรถคันที่ 1</h3><div id="rank-veh" class="rank"></div></div>
+      <div class="card"><h3 class="card-t"><svg class="ic"><use href="#i-warn"/></svg>ปัจจัยที่บันทึกของรถคันที่ 1</h3><div id="rank-fac" class="rank"></div></div>
+    </div>
+    <div class="card">
+      <h3 class="card-t"><svg class="ic"><use href="#i-scooter"/></svg>ยานพาหนะที่เปลี่ยนไปตามเวลา</h3>
+      <p class="note-s pre">จำนวนเหตุที่รถประเภทนั้นเกี่ยวข้อง รายปี แต่ละช่องใช้สเกลของตัวเอง พื้นสีคือช่วงปีที่เลือก</p>
+      <div id="chart-modes" class="modes"></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="caveats">
+    <header class="sec-h"><div><h2>ข้อควรระวังก่อนนำตัวเลขไปใช้</h2><p class="sec-lead">ข้อมูลนี้ผ่านการทำความสะอาดแล้ว แต่ยังมีข้อจำกัดที่ต้องรู้</p></div></header>
+    <div class="caveats">
+      <details class="cav" open><summary><svg class="ic"><use href="#i-warn"/></svg>ปี 2012 และ 2023 ไม่เต็มปี</summary><p>ข้อมูลเริ่ม 1 ก.ค. 2012 และสิ้นสุด 13 ต.ค. 2023 จึงไม่ควรเทียบยอดรวมรายปีของสองปีนี้กับปีอื่นตรงๆ กราฟแนวโน้มไม่แสดงเดือนตุลาคม 2023</p></details>
+      <details class="cav"><summary><svg class="ic"><use href="#i-chart"/></svg>การลดลงหลังปี 2020 ไม่ได้แปลว่าปลอดภัยขึ้น</summary><p>เหตุที่ไม่มีผู้บาดเจ็บหายไปมาก ขณะที่ผู้บาดเจ็บลดลงราว 15% และผู้เสียชีวิตต่อปีไม่ลด ข้อสันนิษฐานคือการบันทึกเหตุเล็กลดลง ยังไม่ได้ตรวจกับ NYPD</p></details>
+      <details class="cav"><summary><svg class="ic"><use href="#i-pin"/></svg>เขตที่กู้คืนมา และเขตที่ไม่ทราบ</summary><p>ต้นฉบับไม่ระบุเขต 31% ผมกู้จากพิกัดและชื่อถนนได้ราว 15% (ถูกต้อง 99.9% ในการทดสอบ) ที่เหลือ 15.6% ยังไม่ทราบเขต และกลุ่มนี้มีอัตราเสียชีวิตสูงกว่าเขตอื่น จึงไม่ใช่ตัวอย่างสุ่ม</p></details>
+      <details class="cav"><summary><svg class="ic"><use href="#i-clock"/></svg>เวลาถูกปัดเป็นนาทีกลมๆ</summary><p>76% ของเหตุถูกบันทึกที่นาทีลงท้าย 0 หรือ 5 กราฟนี้จึงใช้ระดับชั่วโมงเท่านั้น</p></details>
+      <details class="cav"><summary><svg class="ic"><use href="#i-info"/></svg>ไม่มีตัวหารประชากรหรือปริมาณจราจร</summary><p>ตัวเลขเป็นจำนวนเหตุ ไม่ใช่ความเสี่ยงต่อการเดินทางหนึ่งครั้ง เขตหรือช่วงเวลาที่เหตุมากอาจเพราะคนและรถมากเท่านั้น</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>ข้อมูลจากชุด Motor Vehicle Collisions ของนครนิวยอร์ก (NYPD) ผ่านการทำความสะอาดและรวมสถิติโดยโครงการนี้ ตรวจสอบแหล่งต้นทางที่แน่ชัดก่อนอ้างอิงต่อสาธารณะ</p>
+    <p class="foot-links"><a href="manual.html">คู่มือการใช้งาน</a> · <a href="presentation.pptx" download>พรีเซนเตชัน (PowerPoint)</a> · <a href="https://github.com/itrvcjunior-cpu/motor">ซอร์สโค้ดบน GitHub</a></p>
+  </div>
+</footer>
+
+<dialog id="dlg-help" aria-labelledby="help-t">
+  <form method="dialog">
+    <h2 id="help-t">วิธีใช้อย่างย่อ</h2>
+    <ol class="help-l">
+      <li><b>เลือกช่วงปีและเขต</b> ที่แถบตัวกรองด้านบน (แถบจะติดอยู่ด้านบนขณะเลื่อนหน้า)</li>
+      <li><b>ลากบนกราฟแนวโน้ม</b> เพื่อเลือกช่วงปีอย่างรวดเร็ว</li>
+      <li><b>เลื่อนเมาส์หรือแตะ</b> ที่กราฟเพื่อดูตัวเลขจริง</li>
+      <li><b>ซูมแผนที่</b> ด้วยล้อเมาส์หรือปุ่ม + − และลากเพื่อเลื่อน</li>
+      <li><b>คัดลอกลิงก์</b> ในแถบที่อยู่ เพื่อส่งมุมมองที่ตั้งไว้ให้คนอื่น</li>
+    </ol>
+    <div class="dlg-act"><a class="btn ghost" href="manual.html">เปิดคู่มือเต็ม</a><button class="btn primary" value="close">เข้าใจแล้ว</button></div>
+  </form>
+</dialog>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="data/cube.js"></script>
+<script src="data/map.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
